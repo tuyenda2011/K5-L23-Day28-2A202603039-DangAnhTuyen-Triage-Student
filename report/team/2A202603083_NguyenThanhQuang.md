@@ -2,7 +2,7 @@
 
 MSSV **2A202603083** · Nhóm **44 - Đặng Anh Tuyền** · **P1 - Trưởng đánh giá** · 15/12/2026.
 
-**P1 BLOCKED ONLY BY EXTERNAL REQUIREMENTS.** Phần kỹ thuật P1 đã sẵn sàng; còn xác nhận cá nhân, bàn giao thực tế và quyền chia sẻ do coach duyệt. Trạng thái này chưa phải hoàn thành P1 hoặc trạng thái nộp bài của cả nhóm.
+**P1 PARTIAL — chưa nghiệm thu.** T2–T3 và Weighted Recall giữ kết quả đã kiểm chứng. Tám dự thảo và năm phản biện đã chuẩn bị, còn xác nhận cá nhân, làm rõ phạm vi số liệu nguồn P5 và bàn giao T4 thực tế. Báo cáo tổng hợp này không xác nhận P1 hoàn thành hoặc cả nhóm đã nộp bài.
 
 ## Việc đã thực hiện
 
@@ -37,18 +37,18 @@ Giữ checkpoint **62 passed, 0 failed, 0 skipped**; không chạy lại pipelin
 
 Tám dự thảo có số điểm support, khoảng cách, tâm/kích thước/yaw/class/confidence/ID/tốc độ, gap, lỗi đồng thời, đối chiếu v1/v2 và hình học BEV. BEV XY lấy mẫu không phải support 3D; PCA có thể lẫn nền và không kiểm chiều cao. Mã tạm từ so sánh mô tả chưa hiệu chuẩn không chứng minh nhân quả. Có đủ phép đo chưa đồng nghĩa đã phân biệt được sáu ca thiếu chứng cứ. Validator và nhập lại UI chỉ chứng minh định dạng, không chứng minh nguyên nhân đúng.
 
-Năm phản biện có nguồn thật, đã chuẩn bị; trạng thái hiện tại là **READY_FOR_STUDENT_REVIEW**, không còn chờ đầu vào. Nguồn P5 ghim commit và SHA-256, đối chiếu vẫn trùng nội dung ở remote `20c29ec62dd96d5e53d1c23c7fd7c951a0df2dd5`; năm ca khác nhau và ngoài phần P1. Bốn trường số nhận diện được có khác biệt với summary episode: cần kiểm phạm vi frame/cửa sổ trước khi coi là sai bằng chứng; một ca chưa có trường số được bộ phân tích nhận diện. Không sửa evidence hoặc kết luận gốc của P5. Kết quả phản biện chỉ được ghi hoàn tất sau sinh viên xem/xác nhận thật.
+Năm phản biện có nguồn thật, đã chuẩn bị; trạng thái hiện tại là **READY_FOR_STUDENT_REVIEW**, không còn chờ đầu vào. Nguồn P5 ghim commit và SHA-256, đã đối chiếu lại với remote `fccb2b2418998c9fc9398709e316fc4faa415275`; năm ca khác nhau và ngoài phần P1. Bốn trường số nhận diện được khác summary episode và chưa khớp các frame/cửa sổ sẵn có ở độ chính xác đã viết; một ca chưa có trường số được bộ phân tích nhận diện. Bảng đối chiếu cục bộ nêu số nguồn, số chính thức, tập dòng/phía/track, phiên bản, phép gộp và việc cần P5/sinh viên làm rõ. Phạm vi chưa kiểm hết không chứng minh số nguồn sai; không tự đổi kết luận gốc của P5. Đề xuất phản biện và lý do đã bổ sung giới hạn này, nhưng kết quả chỉ hoàn tất sau khi sinh viên xem/xác nhận thật.
 
 T2–T3 đã bàn giao nội bộ theo checkpoint. Phần T4 đã chuẩn bị để P2 nhận sau nghiệm thu, chưa xác nhận gửi. Hồ sơ T6 đã soạn theo checkpoint trước, chờ P4/lead duyệt. P2 giữ triage/sample chung, P3 giữ fixes, P4 giữ báo cáo/quyết định/slide và P5 giữ tag/nộp bài; việc hoàn thành phần kỹ thuật P1 không thay cho nghiệm thu các phần này.
 
 Phiên duy nhất tại `http://127.0.0.1:8844/` có tám ca P1, năm phản biện, nguồn P5 chỉ đọc, số/evidence điền sẵn và tài liệu ôn tập. Kiểm tra trình duyệt cục bộ đã điều hướng đủ 13 ca và 52 mốc frame; nhập/xuất lại bằng giao diện chính thức và tải lại localStorage PASS. Ứng dụng chặn nghiệm thu/xuất khi thiếu xác nhận sinh viên; tự động hóa tạo **0** xác nhận. Bản triage đã nghiệm thu chưa được xuất, bản bàn giao P2 mới được chuẩn bị. Các phép kiểm và ledger chỉ nằm trong `local/`, không phải tệp nộp công khai.
 
-**Bài học cá nhân: chưa được sinh viên xác nhận. Exit ticket: chưa có bằng chứng tự làm/nộp.** Tài liệu ôn tập và phiên nghiệm thu đã chuẩn bị cục bộ; không viết thay trải nghiệm hoặc đánh dấu hoàn thành đánh giá cá nhân.
+**Bài học cá nhân: có dự thảo, chưa được sinh viên xác nhận. Exit ticket: chưa có bằng chứng tự làm/nộp.** Dự thảo ngắn đã đưa vào ô bài học trong cùng phiên: tái lập Recall/Precision, slices, Weighted Recall, class 5, bốn nguyên nhân, bằng chứng định lượng, giới hạn tự động hóa/validator và kiểm lại gợi ý AI. Nội dung dựa trên phần việc có bằng chứng, chờ sinh viên đọc/sửa trước khi đưa vào báo cáo như bài học của mình. Tài liệu ôn đủ ba câu Exit ticket và ví dụ tổng hợp về episode/frame đã sẵn sàng; không phải bài làm được nộp thay sinh viên.
 
 ## Sử dụng AI, quyền chia sẻ và phần còn lại
 
 Tôi sử dụng AI như một công cụ hỗ trợ xây dựng mã đo/kiểm tra, chuẩn bị dự thảo và tổng hợp số liệu cho phần việc P1. Tôi chỉ cung cấp số liệu tổng hợp và trạng thái; dữ liệu từng ca được xử lý bằng chương trình chạy cục bộ, không đưa ảnh, nhãn, point cloud, tọa độ hoặc evidence riêng vào chat. Quy trình kiểm chứng gồm đối chiếu giao thức chính thức, truy vết nguồn số đo, kiểm tra bảo toàn đầu vào và thử nhập/xuất lại kết quả. Tôi cần trực tiếp xem bằng chứng, cân nhắc các giả thuyết cạnh tranh và tự quyết định trước khi nghiệm thu; kết quả kiểm tra tự động chưa xác nhận nguyên nhân đúng hoặc thay thế việc quan sát của tôi.
 
-Repo GitHub hiện Public. Đợt cập nhật lên nhánh `main` chỉ gồm hồ sơ tổng hợp, giữ nguyên công việc đã có của đồng đội. Hồ sơ chi tiết tiếp tục giữ trong `local/`, cùng với dữ liệu đầu vào và thông tin cấu hình riêng nằm ngoài Git. Việc cập nhật báo cáo không đồng nghĩa T4 đã được nghiệm thu hoặc hồ sơ nhóm đã được nộp; chia sẻ bằng chứng chi tiết vẫn cần tuân theo kênh do coach duyệt.
+Repo GitHub hiện Public. Lượt hoàn thiện này chỉ cập nhật báo cáo cá nhân với số tổng hợp và trạng thái; giữ nguyên `metrics_repro.md`, `slices.md` và công việc của đồng đội. Hồ sơ chi tiết tiếp tục giữ trong `local/`, cùng với dữ liệu đầu vào và thông tin cấu hình riêng nằm ngoài Git. Việc cập nhật báo cáo không đồng nghĩa T4 đã được nghiệm thu hoặc hồ sơ nhóm đã được nộp; chia sẻ bằng chứng chi tiết vẫn cần tuân theo kênh do coach duyệt.
 
 P1 còn cần sinh viên nghiệm thu 8/8 ca, xác nhận 5/5 phản biện, tự viết/xác nhận bài học và thực hiện Exit ticket; sau đó xuất và bàn giao T4 qua kênh nội bộ được lớp duyệt. Phiên cục bộ có tải trực tiếp bản xuất sau đủ xác nhận, không cần tìm lại từng tệp. Coach quyết định điểm và chính sách chia sẻ. Không tự nhận P1 COMPLETED hoặc 100/100.
