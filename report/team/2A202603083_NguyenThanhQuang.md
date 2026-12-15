@@ -8,7 +8,8 @@ MSSV **2A202603083** · Nhóm **44 - Đặng Anh Tuyền** · **P1 - Trưởng �
 | --- | --- |
 | P1 TECHNICAL WORK | COMPLETED |
 | P1 ADMINISTRATIVE TASKS | PENDING: Exit ticket READY_TO_SUBMIT, bàn giao P2 READY_TO_SEND; chưa thực sự nộp/gửi |
-| GROUP SUBMISSION | NOT READY: chưa có bản hợp nhất `ket-qua/triage.json` và `ket-qua/fixes.csv`; P4/lead cần hoàn tất hồ sơ nhóm |
+| P1 | PENDING_ADMINISTRATIVE: phần kỹ thuật hoàn tất; chưa đủ bằng chứng kết thúc hai thủ tục gửi/nộp |
+| GROUP SUBMISSION | Chưa xác minh hoàn tất: checkpoint chưa có bản hợp nhất `ket-qua/triage.json` và `ket-qua/fixes.csv`; theo người dùng, đồng đội làm trên main nhưng chưa push. Không dùng trạng thái repo để kết luận phần việc chưa công bố của họ |
 
 Sinh viên xác nhận đã đọc và đồng ý bài học, đã đọc và xác nhận cả ba câu Exit ticket, chấp nhận 8/8 episode và 5/5 phản biện AUTO_REVIEWED, đồng thời xác nhận coach đã cho phép ghi nhận phương pháp tự động hóa trong hồ sơ hiện tại. Đây là xác nhận nội dung thực tế trong phiên này; không đồng nghĩa đã quan sát thủ công từng ca, đã nộp Exit ticket hoặc đã bàn giao P2. Không còn chờ xác nhận lại các nội dung trên.
 
@@ -83,16 +84,26 @@ Tự động hóa giúp truy vết số đo, phát hiện khác biệt phạm vi
 
 Exit ticket có bản trả lời hoàn chỉnh theo templates/exit_ticket.md, biên tập từ EXIT_TICKET_STUDY.md: phân biệt LBL/MDL; episode thay frame; kết luận bất định/phép đo bổ sung. Ví dụ được kiểm trực tiếp: **40 episode = 148 lượt frame-sự-kiện; 8 ca P1 = 13 lượt**, nên phần P1 là **20%** theo ca nhưng **8,7838%** theo lượt frame-sự-kiện. Đây là tổng n_frames của episode, khác frame vật lý phân biệt; ví dụ cho thấy trọng số theo thời lượng, không suy tỷ lệ nguyên nhân/rủi ro toàn bộ dữ liệu.
 
-Bản cuối: `local/p1/completion-20261215/final/EXIT_TICKET_FINAL.md`. Nội dung **CONFIRMED_BY_STUDENT**: sinh viên đã đọc và xác nhận cả ba câu trong phiên ngày 15/12/2026. Trạng thái nộp **READY_TO_SUBMIT**, chưa nộp chính thức. Người dùng cho phép nộp khi coach cho phép nộp tự động, có đúng kênh chính thức và quyền truy cập; hiện chưa tìm thấy thông báo kênh/quyền truy cập hoặc bằng chứng coach cho phép tự động nộp. Quyền dùng AI soạn nội dung được ghi riêng với quyền tự động nộp. Xác nhận nội dung không phải bằng chứng SUBMITTED.
+Bản cuối: `local/p1/completion-20261215/final/EXIT_TICKET_FINAL.md`. Nội dung **CONFIRMED_BY_STUDENT**: sinh viên đã đọc và xác nhận cả ba câu trong phiên ngày 15/12/2026. Trạng thái nộp **READY_TO_SUBMIT**, chưa nộp chính thức. Người dùng cho phép nộp khi coach cho phép nộp tự động, có đúng kênh chính thức và quyền truy cập; chưa xác định được link bài/form Day 28 hoặc thông báo cho phép tự động nộp. Quyền dùng AI soạn nội dung được ghi riêng với quyền tự động nộp. Xác nhận nội dung không phải bằng chứng SUBMITTED.
 
 Người nhận T4: **Nguyễn Cao Ngọc Đức – P2**. Đã chuẩn bị đủ gói FINAL, phản biện, validator, nguồn đo/manifest và P2_MESSAGE_READY.txt. **READY_TO_SEND**, chưa gửi/chưa có phản hồi nhận vì chưa xác định được kênh nội bộ được coach duyệt. Đây là phương án chuẩn bị bàn giao được chỉ thị cho phép khi chưa gửi trực tiếp được. Không chọn email/kênh thay lớp hoặc ghi đè triage.json chung. T2–T3 đã bàn giao theo checkpoint; T4 chưa được ghi SENT/RECEIVED.
 
 Tệp cần gửi: `local/p1/completion-20261215/final/P1_P2_HANDOFF_FINAL.zip`; dùng nguyên tin nhắn `local/p1/completion-20261215/final/P2_MESSAGE_READY.txt`. Đã đối chiếu gói có đủ 8 episode, 5 phản biện, Validator/UI PASS, nhóm 44, đúng người nhận; 15 tệp trong manifest khớp SHA-256/kích thước trong manifest, tổng 16 mục gồm manifest. Gói chỉ chứa hồ sơ và số đo dẫn xuất nội bộ phục vụ truy vết, không có ảnh, nhãn đầu vào, point cloud, `.env` hoặc student_pack; chỉ được gửi qua kênh nội bộ được duyệt. Gói hiện có được giữ nguyên.
 
-## Sử dụng AI, bảo mật và phần còn chờ
 
-AI hỗ trợ mã đo/kiểm, tự động hóa và soạn hồ sơ theo quyền người dùng xác nhận coach cho phép. Số đo từng ca được kiểm cục bộ với dữ liệu được giao; lượt chốt này chỉ dùng số tổng hợp và trạng thái để biên tập. Gợi ý AI được đối chiếu nguồn số, giao thức matching chính thức, phạm vi thống kê, hash bảo toàn và UI roundtrip đã PASS. Bài học và Exit ticket có hỗ trợ AI đã được sinh viên đọc và xác nhận; AUTO_REVIEWED vẫn phân biệt với HUMAN_REVIEWED, không phát sinh xác nhận quan sát thủ công.
+## Chốt riêng phần Quang trên main — 15/12/2026
 
-Repository Public: lượt chốt chỉ commit/push `report/team/2A202603083_NguyenThanhQuang.md` theo ủy quyền. `.env`, `local/`, student_pack, dữ liệu VinFast, ảnh, nhãn, point cloud, ZIP và bằng chứng chi tiết không được stage/push. Không ghi đè công việc đồng đội, không force push hoặc tạo tag nộp thay lead. Metrics, slices và báo cáo nhóm giữ nguyên.
+Theo chỉ thị bổ sung của người dùng, chỉ cập nhật báo cáo Nguyễn Thanh Quang; đồng đội đang làm trên main và chưa push. Không chờ hoặc hợp nhất phần chưa công bố của họ, không thay đổi triage.json chung, fixes.csv, báo cáo nhóm hoặc tag nộp của lead.
 
-Hai việc hành chính P1 còn thiếu là nộp đúng Exit ticket khi đủ điều kiện và gửi gói P2 qua kênh nội bộ được coach duyệt, lưu bằng chứng thực tế tương ứng. SUBMISSION.md chỉ quy định loại kênh và tài khoản LMS cá nhân; kiểm tra hồ sơ, Gmail và tìm kiếm Drive chưa xác định được kênh phù hợp. Việc P5 làm rõ phạm vi số liệu vẫn là giới hạn của phản biện đã hoàn tất, không phải yêu cầu xác nhận lại sinh viên. GROUP SUBMISSION NOT READY độc lập với việc kỹ thuật P1 đã hoàn tất; không suy từ báo cáo P1 rằng cả nhóm đã nộp bài. Coach quyết định điểm, không tự chấm 100/100.
+| Mục kiểm tra | Kết quả thực tế |
+| --- | --- |
+| Episode / phản biện | 8/8 AUTO_REVIEWED; 5/5 AUTO_REVIEWED |
+| Bài học / nội dung Exit ticket | CONFIRMED_BY_STUDENT; giữ nguyên bản FINAL và ghi nhận hỗ trợ AI |
+| QA | PASS theo hồ sơ FINAL; checkpoint 62 passed, 0 failed, 0 skipped; không chạy lại mô hình/test |
+| Gói bàn giao | CRC PASS; 16 mục, gồm manifest và 15 tệp khớp SHA-256/kích thước; payload cục bộ không đổi |
+| Exit ticket | Đúng họ tên, MSSV 2A202603083, nhóm 44; đủ ba câu trả lời; chưa nộp |
+| Tìm kênh ở lượt chốt | Gmail không có thông báo kênh Day 28 phù hợp; danh bạ không có người nhận khớp; công cụ trình duyệt không liệt kê phiên đang kết nối, công cụ ứng dụng báo không kết nối được native pipe |
+| Bàn giao / nộp chính thức | READY_TO_SEND / READY_TO_SUBMIT; chưa có bằng chứng gửi, nhận hoặc nộp; không ghi SENT, RECEIVED, SUBMITTED hay P1 COMPLETED |
+| Bảo mật | PASS trong phạm vi gói bàn giao và thay đổi Git của lượt chốt: gói không có ảnh, nhãn đầu vào, point cloud, .env hoặc student_pack; local/ và ZIP vẫn bị Git bỏ qua; chỉ stage báo cáo cá nhân tổng hợp |
+
+Không gửi gói qua kênh tự chọn hoặc GitHub Public. Hồ sơ chi tiết và kết quả kiểm tra giữ cục bộ; phần việc kỹ thuật P1 đã hoàn tất, hai thủ tục hành chính vẫn chờ đúng kênh và quyền truy cập. Chưa có bằng chứng để xác nhận hoàn tất hành chính hoặc nộp bài chung của nhóm.
