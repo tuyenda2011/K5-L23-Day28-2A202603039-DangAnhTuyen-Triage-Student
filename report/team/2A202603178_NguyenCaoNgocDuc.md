@@ -16,7 +16,13 @@ Mẫu CLI và mẫu của giao diện trùng cả 40 vị trí. Khi tạo lại 
 
 Đổi ID là biểu hiện lỗi, còn nguyên nhân có thể nằm ở tracker, nhãn hoặc dữ liệu đầu vào. So với v1 và kiểm khoảng đứt giúp tránh quy tất cả ca đổi ID cho mô hình.
 
+## Phản biện và hợp nhất
+
+Mình đã phản biện 5/5 ca của P4 (#25–29) bằng đối chiếu v1/v2 trên các frame có lỗi, kết hợp số điểm LiDAR, khoảng cách và thời điểm đứt dữ liệu. Ba ca cho giả thuyết cùng hướng, hai ca còn khác mã đề xuất và cần đối chiếu lại trên BEV. Bản nhận xét chi tiết được giữ để bàn giao nội bộ.
+
+Bản gộp cục bộ có 24/40 ca của P2, P4 và P5, đủ 24/24 bằng chứng bằng số và 0 mục trùng. Mẫu lấy từ `sample40.json` trên `main` khớp mẫu nhóm 44 đã kiểm.
+
 ## Phần còn lại
 
-- Rà lại các mã dự thảo trên BEV và phản biện chéo 5 ca khi có kết quả thành viên khác.
-- Hợp nhất kết quả nhóm, rà xung đột, kiểm 40/40 ca có mã và bằng chứng bằng số trước khi xuất bản T4.
+- Đối chiếu trên BEV các nhận định dự thảo và hai điểm còn khác với P4.
+- Nhận hai bản phân loại của P1 và P3, hợp nhất và kiểm 40/40 ca có mã và bằng chứng bằng số trước khi xuất bản T4.
