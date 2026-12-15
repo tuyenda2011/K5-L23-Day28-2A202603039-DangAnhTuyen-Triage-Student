@@ -1,0 +1,42 @@
+[
+  {
+    "ep": "03-miss-L1336-39",
+    "root_cause": "SNS",
+    "evidence": "P5, #33: Chọn SNS vì cả v1/v2 miss 12/12 frame 39–50, điểm trong hộp đều 0 dù xa trung vị chỉ 18.91 m. BEV ở 39,43,50 không thấy cụm trong hộp hoặc vùng mở rộng mỗi cạnh 1 m; đến frame 51 có lại 46 điểm và cả hai bản khớp IoU 0.910. Nhãn ổn định, yaw nhảy tối đa 2.1 độ, không sát gap. Cần LiDAR đầy đủ hoặc quan sát che khuất để phân biệt với nhãn lệch hay lỗi đồng bộ nội dung. Số điểm XY hiển thị không thay thế support.csv."
+  },
+  {
+    "ep": "03-miss-L1245-22",
+    "root_cause": "SNS",
+    "evidence": "P5, #34: Chọn SNS: v1/v2 cùng miss 3/3 frame 22–24, điểm trong hộp đều 0, xa trung vị 46.17 m. Trên BEV 21–24, frame 21 còn cụm điểm và cả hai bản khớp IoU 0.895; sau đó hộp rời vùng có điểm. Vùng mở rộng mỗi cạnh 1 m tại 22,23,24 chỉ có 1,1,0 điểm XY hiển thị. Có gap tại 21, nhưng miss quanh gap toàn sequence là 63/263, ngoài gap 267/892; timestamp CSV cũng khớp ego. Vẫn cần kiểm LiDAR đầy đủ để loại khả năng lệch nội dung sau gap."
+  },
+  {
+    "ep": "05-miss-L1215-9",
+    "root_cause": "LBL",
+    "evidence": "P5, #35: Tạm chọn LBL vì track chỉ có 5 frame 9–13, kích thước không đổi, tốc độ bù ego 0.001 m/s nhưng không có điểm hỗ trợ ở cả 5 frame; cả v1/v2 đều miss. Xa trung vị 24.68 m. BEV ở 9,10,11,13 không thấy cụm trong hộp hoặc vùng mở rộng mỗi cạnh 1 m, còn vật thể lân cận vẫn có điểm và dự đoán. Frame 11 chỉ 2/42 hộp nhãn có 0 điểm, không sát gap. Tuy nhiên, che khuất cũng có thể gây hiện tượng này. Cần LiDAR đầy đủ hoặc quan sát bổ sung trước khi kết luận nhãn thừa; chưa đề xuất xóa nhãn."
+  },
+  {
+    "ep": "04-miss-L1130-1",
+    "root_cause": "MDL",
+    "evidence": "P5, #36: Chọn MDL vì v2 miss cả frame 1–3, còn v1 khớp frame 1,2 với IoU 0.845,0.847. BEV 1–4 cho thấy cụm điểm ở hai frame đầu, số điểm trong hộp là 136,83. Frame 3 chỉ còn 19 điểm và cả hai bản miss nên có thể do SNS. Xa trung vị 18.58 m, nhãn nhảy diện tích 0.24 m² và yaw 7.0 độ. Track hết trước gap 4; tỷ lệ miss quanh gap là 31/179, ngoài gap 320/1243. Timestamp CSV khớp ego, nhưng chưa loại được mọi lỗi đồng bộ nội dung. Chưa quy chắc frame 3 cho mô hình."
+  },
+  {
+    "ep": "04-miss-L1192-10",
+    "root_cause": "SNS",
+    "evidence": "P5, #37: Chọn SNS: cả hai bản miss 3/3 frame 10–12, điểm trong hộp đều 0, khoảng cách lần lượt 15.05,36.06,57.68 m. Đã xem BEV 9–12: frame 9 còn cụm rõ, có 1193 điểm và cả hai bản khớp IoU 0.893; từ 10–12 không thấy cụm trong hộp hoặc vùng mở rộng mỗi cạnh 1 m. Nhãn qua xe về phía +y và xa dần, không sát gap, yaw nhảy tối đa 2.9 độ. Vẫn có thể là nhãn kéo dài sau khi vật thể không còn quan sát được. Cần nguồn đầy đủ để phân biệt, chưa đề xuất sửa nhãn."
+  },
+  {
+    "ep": "01-miss-L1369-42",
+    "root_cause": "MDL",
+    "evidence": "P5, #38: Chọn MDL: v2 miss 13/13 frame 42–54, v1 chỉ miss 2/13. Ở 11 frame v1 khớp, IoU từ 0.597 đến 0.916; IoU lớn nhất của mọi hộp v2 trong cả episode chỉ 0.077, dưới ngưỡng 0.3. BEV 42,43,44,50 cho thấy frame 42,44,50 có cụm hỗ trợ nhãn và hộp v1 khớp. Trung vị 37 điểm, xa 13.68 m; frame 43 chỉ 3 điểm nên có thể kèm SNS, frame 53 cả hai bản miss. Nhãn nhảy diện tích 0.31 m², yaw 9.0 độ, không có gap và timestamp CSV khớp ego. Đây là bằng chứng cho ca này, chưa thể suy rộng ra toàn dữ liệu."
+  },
+  {
+    "ep": "04-miss-L1370-42",
+    "root_cause": "SNS",
+    "evidence": "P5, #39: Nghiêng SNS vì vật thể xa 68.41 m và điểm thưa. Cả hai bản miss ở 4 frame 42,45,47,49; số điểm tương ứng 17,18,24,31. Trung vị trên cả khoảng 42–49 là 24 điểm. Đã xem BEV 41,42,45,49: ngay frame 41 cũng không thấy điểm trên ảnh, dù support có 25 điểm và cả hai bản khớp IoU 0.609. Vì vậy không dùng ảnh trống để khẳng định mất LiDAR. Không sát gap, yaw nhảy 6.8 độ. Cần LiDAR đầy đủ và so các track cùng class/độ xa để phân biệt SNS với MDL."
+  },
+  {
+    "ep": "04-miss-L1209-12",
+    "root_cause": "SNS",
+    "evidence": "P5, #40: Chọn SNS: cả hai bản miss 3/3 frame 12–14, điểm trong hộp đều 0, khoảng cách 14.81,32.58,50.80 m. BEV 11–14 cho thấy frame 11 còn cụm rõ, có 988 điểm và cả hai bản khớp IoU 0.922; từ 12–14 không thấy cụm trong hộp hoặc vùng mở rộng mỗi cạnh 1 m khi nhãn qua xe về phía +y. Không sát gap, yaw nhảy tối đa 5.7 độ. Cần LiDAR đầy đủ để kiểm vùng nhìn và che khuất, đồng thời loại khả năng nhãn kéo dài quá đoạn quan sát được; chưa đề xuất sửa nhãn."
+  }
+]
