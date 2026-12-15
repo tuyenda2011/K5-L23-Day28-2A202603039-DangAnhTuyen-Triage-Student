@@ -90,13 +90,6 @@ Người nhận T4: **Nguyễn Cao Ngọc Đức – P2**. Đã chuẩn bị đ�
 
 Tệp cần gửi: `local/p1/completion-20261215/final/P1_P2_HANDOFF_FINAL.zip`; dùng nguyên tin nhắn `local/p1/completion-20261215/final/P2_MESSAGE_READY.txt`. Đã đối chiếu gói có đủ 8 episode, 5 phản biện, Validator/UI PASS, nhóm 44, đúng người nhận; 15 tệp trong manifest khớp SHA-256/kích thước trong manifest, tổng 16 mục gồm manifest. Gói chỉ chứa hồ sơ và số đo dẫn xuất nội bộ phục vụ truy vết, không có ảnh, nhãn đầu vào, point cloud, `.env` hoặc student_pack; chỉ được gửi qua kênh nội bộ được duyệt. Gói hiện có được giữ nguyên.
 
-## Sử dụng AI, bảo mật và phần còn chờ
-
-AI hỗ trợ mã đo/kiểm, tự động hóa và soạn hồ sơ theo quyền người dùng xác nhận coach cho phép. Số đo từng ca được kiểm cục bộ với dữ liệu được giao; lượt chốt này chỉ dùng số tổng hợp và trạng thái để biên tập. Gợi ý AI được đối chiếu nguồn số, giao thức matching chính thức, phạm vi thống kê, hash bảo toàn và UI roundtrip đã PASS. Bài học và Exit ticket có hỗ trợ AI đã được sinh viên đọc và xác nhận; AUTO_REVIEWED vẫn phân biệt với HUMAN_REVIEWED, không phát sinh xác nhận quan sát thủ công.
-
-Repository Public: lượt chốt chỉ commit/push `report/team/2A202603083_NguyenThanhQuang.md` theo ủy quyền. `.env`, `local/`, student_pack, dữ liệu VinFast, ảnh, nhãn, point cloud, ZIP và bằng chứng chi tiết không được stage/push. Không ghi đè công việc đồng đội, không force push hoặc tạo tag nộp thay lead. Metrics, slices và báo cáo nhóm giữ nguyên.
-
-Hai việc hành chính P1 còn thiếu là nộp đúng Exit ticket khi đủ điều kiện và gửi gói P2 qua kênh nội bộ được coach duyệt, lưu bằng chứng thực tế tương ứng. SUBMISSION.md chỉ quy định loại kênh và tài khoản LMS cá nhân; hồ sơ, Gmail và tìm kiếm Drive ở checkpoint chưa xác định được kênh phù hợp. Việc P5 làm rõ phạm vi số liệu vẫn là giới hạn của phản biện đã hoàn tất, không phải yêu cầu xác nhận lại sinh viên. Trạng thái nộp chung của nhóm độc lập với phần kỹ thuật P1; không suy từ báo cáo P1 rằng cả nhóm đã nộp bài. Coach quyết định điểm, không tự chấm 100/100.
 
 ## Chốt riêng phần Quang trên main — 15/12/2026
 
