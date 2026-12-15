@@ -1,24 +1,39 @@
 # Báo cáo gửi đội mô hình - Nhóm 44
 
-**DỰ THẢO CHỜ NGHIỆM THU T4–T6 · 15/12/2026.** Khuyến nghị **HOLD v2**: recall và tính liên tục đều suy giảm. Số liệu xác nhận mức suy giảm, chưa đủ bằng chứng phân bổ nguyên nhân MDL/LBL/SNS/PRC.
+**Đề xuất HOLD v2.** Recall giảm 3,5945 điểm phần trăm, IDSW gần gấp đôi. Bản gán đã đủ 40 ca, nhưng còn bất đồng về nguyên nhân và chưa có sửa nhãn nào đủ căn cứ để chốt trong lượt rà soát này.
 
-| Chỉ số | v1 | v2 | Chênh lệch v2 − v1 |
+## Số liệu tái lập
+
+| Chỉ số | v1 | v2 | Chênh lệch v2 - v1 |
 | --- | --- | --- | --- |
-| Recall | 83,3773% (5683/6816) | 79,7829% (5438/6816) | −3,594484 đpt |
-| Precision | 96,8308% (5683/5869) | 95,8576% (5438/5673) | −0,973235 đpt |
+| Recall | 83,3773% (5683/6816) | 79,7829% (5438/6816) | -3,594484 đpt |
+| Precision | 96,8308% (5683/5869) | 95,8576% (5438/5673) | -0,973235 đpt |
 | IDSW / Fragmentation | 49 / 207 | 94 / 225 | +45 / +18 |
-| Weighted Recall | 83,5181% (7231/8658) | 78,1012% (6762/8658) | −5,416955 đpt |
+| Recall có trọng số | 83,5181% (7231/8658) | 78,1012% (6762/8658) | -5,416955 đpt |
 
-**Phương pháp và trọng số.** BEV IoU ≥0,3, greedy, không xét class, không lọc confidence. Cộng tử/mẫu trước khi chia. Trọng số class 1–5 là **1,1,1,2,2**, cùng matching cho v1/v2, theo ví dụ T6 để kiểm độ nhạy khi tăng tầm quan trọng class 4–5. P1 đã xác nhận lý do; chưa có ánh xạ tên class hoặc chính sách rủi ro coach duyệt. Đối chứng mọi trọng số bằng 1 khớp recall thường. Weighted giảm thêm 1,822472 đpt vì class 4–5 đóng góp 224/245 TP mất ròng. IDSW báo riêng.
+Khớp tham lam với BEV IoU ≥0,3, không xét class, không lọc confidence; cộng tử số và mẫu số của 5 sequence trước khi chia. Trọng số class 1-5 là **1,1,1,2,2**, dùng cùng bộ cho hai bản theo ví dụ T6 để kiểm độ nhạy. P1 đã xác nhận lý do chọn; đây chưa phải trọng số rủi ro vận hành. Recall có trọng số giảm nhiều hơn recall thường 1,822472 đpt. IDSW tính riêng.
 
-| Phát hiện / giả thuyết cần kiểm | Bằng chứng tổng hợp | Khuyến nghị / phụ trách |
+## Nguyên nhân trong mẫu 40 ca
+
+| Mã được gán | Số ca / tổng ca đã gán | Tỷ lệ trong mẫu |
 | --- | --- | --- |
-| 1. Suy giảm tập trung class 5; có thể do mô hình, nhãn hoặc điều kiện quan sát | 441/522 còn 231/522; −40,2299 đpt; mất 210/245=85,71% TP ròng | P0: P1/P2 đối chiếu cùng hộp/frame giữa hai bản và bốn giả thuyết bằng LiDAR |
-| 2. Suy giảm mới không chỉ ở đối tượng ít điểm | ≥30 điểm: 3973/4164 còn 3791/4164, mất 182 TP. Lát 0–7 điểm chỉ mất thêm 2/888 GT | P1: đội mô hình và P1 kiểm hình học/association, tách khó sẵn có khỏi suy giảm mới |
-| 3. Liên tục track xấu hơn; gap chưa chứng minh PRC | IDSW +91,84%; Frag +8,70%. Gần gap: 968/1077 còn 923/1077; còn lại: 4715/5739 còn 4515/5739 | P0: P1/P2 kiểm timestamp/ego/association và track lân cận trước–trong–sau |
+| MDL | 14/40 | 35,0% |
+| LBL | 9/40 | 22,5% |
+| SNS | 11/40 | 27,5% |
+| PRC | 6/40 | 15,0% |
 
-**Lát bổ sung.** 10–30 m: 2121/2441 còn 1950/2441 (−7,0053 đpt). Đầu/giữa/cuối mất 117/86/42 TP; cuối khó nhất tuyệt đối (1406/1884=74,6285%). Các phân hoạch chồng nhau, không cộng đóng góp giữa chúng.
+`triage.json` khớp mẫu nhóm 44, không trùng và có số trong 40/40 bằng chứng. Bảng trên mô tả **các mã hiện đang gán**, gồm cả mã tạm; không phải phân bố nguyên nhân đã được coach xác nhận. Mẫu ưu tiên loại lỗi nên chưa đủ chứng cứ quy phần recall giảm cho từng nguyên nhân. Báo cáo P1 ghi đã AUTO_REVIEWED 8 ca và 5 phản biện, nhưng phần P1 trong JSON gộp vẫn ghi trạng thái dự thảo; cần đối chiếu bản FINAL trước khi chốt nộp.
 
-**Nguyên nhân trong mẫu và sửa nhãn.** Có 32/40 bản ghi không trùng, thiếu P3 #17–24; P1 mới 0/8 nghiệm thu, 0/5 phản biện xác nhận. Chưa có bằng chứng nghiệm thu chung nên MDL/LBL/SNS/PRC đều **chưa tính phân bố**; không dùng 32 dự thảo làm mẫu số đã xác nhận. Có một thao tác sửa từ nguồn P4, chờ P3 kiểm LiDAR/phạm vi và phê duyệt; chưa có `ket-qua/fixes.csv`, chưa có điểm cải thiện do coach trả.
+## Phát hiện và việc nên làm
 
-**Giới hạn và quyết định.** Mẫu 40 ưu tiên loại lỗi không đại diện tỷ lệ nguyên nhân toàn bộ dữ liệu; các hộp cùng track phụ thuộc nhau. Chưa đủ chứng cứ quy phần recall giảm cho từng nguyên nhân. HOLD đến khi đủ 40 ca, phản biện, xác nhận nhãn và các điều kiện trong [decision.md](../../ket-qua/decision.md). Coach/lead chốt ngưỡng và quyết định. Nguồn: [metrics_repro.md](../../ket-qua/metrics_repro.md), [slices.md](../../ket-qua/slices.md). Giữ checkpoint **62 passed, 0 failed, 0 skipped**, không chạy lại pipeline.
+| Phát hiện | Bằng chứng | Khuyến nghị | Ưu tiên |
+| --- | --- | --- | --- |
+| Suy giảm tập trung ở class 5 | 441/522 còn 231/522; giảm 40,2299 đpt, chiếm 210/245 = 85,71% TP mất ròng | P1/P2 kiểm cùng hộp/frame, nhãn và association trước khi quy cho mô hình | Cao |
+| Suy giảm mới không chỉ ở vật ít điểm | Lát ≥30 điểm mất 182 TP: 3973/4164 còn 3791/4164; lát 0-7 điểm chỉ mất thêm 2/888 GT | Đội mô hình kiểm định vị, class và tracker trên các ca đã đối chiếu | Cao |
+| Track kém liên tục hơn, chưa chứng minh do gap | IDSW 49 lên 94, Frag 207 lên 225; gần gap 968/1077 còn 923/1077 | Kiểm timestamp, ego và track lân cận; so với vùng ngoài gap | Cao |
+
+## Sửa nhãn và quyết định
+
+P3 đã đưa lên 8 đề xuất. Rà lại thấy có lệnh không đổi nhãn gốc, có giá trị chỉ làm tròn nhãn, có sửa hướng chưa rõ phạm vi và có lệnh xóa hộp vẫn có nhiều điểm. Vì vậy **`fixes.csv` hiện chỉ có header, 0/30 thao tác**; 8 đề xuất được lưu và giải thích trong [bảng rà soát trong báo cáo P3](2A202603213_LeTrungTa.md). Chưa có điểm cải thiện nhãn do coach trả, không tự tính mức tăng recall sau sửa.
+
+Giữ **HOLD** vì các chỉ số đều xấu hơn v1. Việc đã đủ tệp không đồng nghĩa mô hình đủ điều kiện phát hành. P4/lead cần xem lại các ca còn bất đồng và căn cứ sửa nhãn, rồi chốt điều kiện trong [decision.md](../../ket-qua/decision.md). Các lát có thể chồng nhau; không cộng đóng góp giữa các lát. Số liệu chi tiết ở [metrics_repro.md](../../ket-qua/metrics_repro.md) và [slices.md](../../ket-qua/slices.md).

@@ -1,19 +1,30 @@
 # Quyết định đề xuất - Nhóm 44
 
-**DỰ THẢO CHỜ P4/LEAD NGHIỆM THU · 15/12/2026. Khuyến nghị HOLD v2.** Đây là quyết định đánh giá mô hình, độc lập với trạng thái hồ sơ nộp hiện là NOT READY.
+**HOLD v2.** Đây là đề xuất để nhóm xem lại, chưa phải quyết định phát hành của coach/lead.
 
-| Lựa chọn | Căn cứ | Điều kiện / người phụ trách |
-| --- | --- | --- |
-| RELEASE | Chưa có bằng chứng đủ mạnh: recall 5683/6816 còn 5438/6816 (−3,594484 đpt); weighted 7231/8658 còn 6762/8658 (−5,416955 đpt); precision 5683/5869 còn 5438/5673 | Chỉ xem xét sau các điều kiện dưới và coach/lead duyệt |
-| HOLD (đề xuất hiện tại) | IDSW 49 lên 94; Fragmentation 207 lên 225; class 5 mất 210/245 TP ròng. Chưa phân biệt nguyên nhân; 32/40 bản ghi, P1 0/8 nghiệm thu, phản biện 0/5 | P1/P2 hoàn tất bằng chứng và phản biện; P3 kiểm nhãn; P4/lead chốt lại quyết định |
-| REWORK | Hợp lý khi phép đo phân biệt xác nhận lỗi cụ thể. Suy giảm metric hiện chưa định danh bộ phận cần sửa | Nếu MDL: đội mô hình sửa detector/tracker; LBL: P3 sửa theo LiDAR; SNS: đội cảm biến; PRC: đội xử lý. Mỗi việc phải có ca xác nhận, người nhận và kiểm hồi quy |
+## Căn cứ
 
-Điều kiện xem xét gỡ HOLD:
+- Recall: 5683/6816 xuống 5438/6816, giảm 3,594484 điểm phần trăm.
+- Precision: 5683/5869 xuống 5438/5673, giảm 0,973235 điểm phần trăm.
+- Recall trọng số: 7231/8658 xuống 6762/8658, giảm 5,416955 điểm phần trăm. Cùng bộ trọng số 1,1,1,2,2 cho v1/v2, dùng để kiểm độ nhạy.
+- IDSW tăng 49 lên 94; Fragmentation tăng 207 lên 225.
+- Class 5 mất 210/245 TP ròng, recall từ 441/522 còn 231/522. Chưa xác định được phần suy giảm nào do mô hình, nhãn, cảm biến hay quy trình.
 
-1. P2 có 40/40 episode đúng mẫu 44, không trùng/thiếu, schema hợp lệ, evidence có số và nghiệm thu thật. P1 xác nhận 8 ca và 5 phản biện; ca chưa đủ chứng cứ phải có mã tạm, giả thuyết cạnh tranh và phép đo phân biệt. Không đổi tạm thành kết luận chắc chắn bằng chương trình.
-2. P3 kiểm thao tác sửa trên điểm LiDAR, tối đa 30 thao tác; lead kiểm tag `fixes-d28` trước mốc nộp một lần. Coach xác nhận mức cải thiện, không tự suy điểm hoặc tạo nhãn khớp v2.
-3. Đối chiếu cùng hộp/frame v1/v2 cho class 5, association trước–trong–sau và timestamp/ego ở cửa sổ gần gap so với cửa sổ đối chứng. Chưa có các phép đo xác nhận này thì duy trì HOLD.
-4. Ngưỡng **đề xuất để coach duyệt**, không phải chuẩn đã được phê duyệt: trên cùng giao thức và bộ nhãn được coach xác nhận, recall ≥5683/6816, precision ≥5683/5869, weighted ≥7231/8658, IDSW ≤49, Fragmentation ≤207; class 5 ≥441/522 khi mẫu số giữ nguyên. Nếu nhãn đổi, tái đo cả v1/v2 cùng bộ mới và báo tử/mẫu, không so trực tiếp mẫu số khác.
-5. Các lát class/distance/points/time không có suy giảm chưa giải thích; coach chốt dung sai và phạm vi ứng dụng. Bộ 1,1,1,2,2 chỉ là kiểm độ nhạy theo ví dụ T6, chưa phải trọng số rủi ro vận hành.
+## Hồ sơ hiện có
 
-Không suy tỷ lệ nguyên nhân từ mẫu ưu tiên 40 episode ra toàn bộ suy giảm. Chưa có nguyên nhân mẫu đã nghiệm thu hoặc mức cải thiện nhãn coach xác nhận; đó là giới hạn quyết định hiện hành. Nguồn tổng hợp: [metrics_repro.md](metrics_repro.md), [slices.md](slices.md), [báo cáo nhóm](../report/team/group_report.md).
+Đã gộp đủ 40/40 ca đúng mẫu 44; không trùng, tất cả có mã hợp lệ và bằng chứng số. Mã đang gán gồm 14 MDL, 9 LBL, 11 SNS, 6 PRC; có cả mã tạm. Đây là mô tả mẫu ưu tiên loại lỗi, chưa phải tỷ lệ nguyên nhân của toàn bộ dữ liệu.
+
+Báo cáo P1 ghi hoàn thành AUTO_REVIEWED 8 ca và 5 phản biện, nhưng các mục P1 trong JSON gộp còn ghi dự thảo. P2 cần đối chiếu bản FINAL được nhắc trong báo cáo. Phản biện P5/P4 còn khác mã ở ca #27; ca #25 cùng mã nhưng khác cách giải thích. Đã ghi các điểm cần kiểm trong hồ sơ phản biện, chưa tự đổi mã của đồng đội.
+
+Đã rà 8 đề xuất sửa nhãn. Hiện chưa đưa thao tác nào vào bản nộp: `fixes.csv` chỉ có header, dùng **0/30 thao tác**. Lý do và bản đề xuất gốc được ghi trong [bảng rà soát trong báo cáo P3](../report/team/2A202603213_LeTrungTa.md). Chưa có kết quả chấm chất lượng nhãn từ coach.
+
+## Điều kiện xem xét lại
+
+1. **Chốt bằng chứng:** P2 đối chiếu bản FINAL của P1 và các ca còn bất đồng. Ca chưa chắc giữ mã tạm, ghi giả thuyết khác và phép đo để phân biệt; không biến kết quả kiểm định dạng thành xác nhận nguyên nhân đúng.
+2. **Chốt sửa nhãn:** P3/P4/lead đọc lại 8 đề xuất; chỉ đưa thao tác có căn cứ LiDAR vào `fixes.csv`, tối đa 30 thao tác. Nếu không có sửa đổi đủ căn cứ, có thể giữ 0 thao tác và nêu lý do. Coach xác nhận chất lượng sau sửa.
+3. **Kiểm hồi quy:** so v1/v2 trên cùng giao thức và bộ nhãn được xác nhận, tập trung class 5, các track đổi ID và vùng quanh gap. Nếu nhãn đổi, đo lại cả hai phiên bản trên cùng bộ nhãn mới.
+4. **Duyệt ngưỡng:** đề xuất lấy v1 làm mốc: recall ≥5683/6816, precision ≥5683/5869, weighted ≥7231/8658, IDSW ≤49, Frag ≤207; class 5 ≥441/522 nếu mẫu số không đổi. Đây là ngưỡng đề xuất, coach/lead cần chốt dung sai và phạm vi áp dụng.
+
+Chỉ xem xét **RELEASE** khi đạt các điều kiện đã được duyệt. Chọn **REWORK** khi xác nhận được lỗi và bên phụ trách sửa: đội mô hình với MDL, P3 với LBL, đội cảm biến với SNS, đội xử lý với PRC. Hồ sơ đủ để rà soát chưa thay thế việc kiểm chất lượng mô hình.
+
+Tag `fixes-d28` và `nop-d28` chưa được tạo trong lượt này. Chưa ghi nhận nộp LMS hoặc nộp exit ticket.

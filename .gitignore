@@ -26,10 +26,6 @@ triage_data.js
 !/ket-qua/decision.md
 !/ket-qua/present.pdf
 !/ket-qua/cvat_features.md
-!/ket-qua/triage_P5_DangAnhTuyen.json
-!/ket-qua/review_P5_DangAnhTuyen.md
-!/ket-qua/checklist_P5_DangAnhTuyen.md
-!/ket-qua/exit_ticket_P5_DangAnhTuyen.md
 __pycache__/
 /src/p5/verify_p5.py
 .pytest_cache/
@@ -40,3 +36,4 @@ __pycache__/
 !/docs/images/cvat/sau-loai-loi-pandaset.png
 !/docs/images/cvat/giao-dien-error-triage-that.png
 !/docs/images/cvat/hinh-dang-nguyen-nhan-that.png
+/.env

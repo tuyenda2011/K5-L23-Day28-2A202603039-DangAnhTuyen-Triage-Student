@@ -9,7 +9,7 @@ MSSV **2A202603083** · Nhóm **44 - Đặng Anh Tuyền** · **P1 - Trưởng �
 | P1 TECHNICAL WORK | COMPLETED |
 | P1 ADMINISTRATIVE TASKS | PENDING: Exit ticket READY_TO_SUBMIT, bàn giao P2 READY_TO_SEND; chưa thực sự nộp/gửi |
 | P1 | PENDING_ADMINISTRATIVE: phần kỹ thuật hoàn tất; chưa đủ bằng chứng kết thúc hai thủ tục gửi/nộp |
-| GROUP SUBMISSION | Chưa xác minh hoàn tất: checkpoint chưa có bản hợp nhất `ket-qua/triage.json` và `ket-qua/fixes.csv`; theo người dùng, đồng đội làm trên main nhưng chưa push. Không dùng trạng thái repo để kết luận phần việc chưa công bố của họ |
+| GROUP SUBMISSION | Cập nhật theo bản đã pull: có triage đủ 40/40, có báo cáo/decision/slide; fixes đã được rà lại và hiện có 0 thao tác chốt. Chưa có xác nhận nộp hoặc chốt tag. |
 
 Sinh viên xác nhận đã đọc và đồng ý bài học, đã đọc và xác nhận cả ba câu Exit ticket, chấp nhận 8/8 episode và 5/5 phản biện AUTO_REVIEWED, đồng thời xác nhận coach đã cho phép ghi nhận phương pháp tự động hóa trong hồ sơ hiện tại. Đây là xác nhận nội dung thực tế trong phiên này; không đồng nghĩa đã quan sát thủ công từng ca, đã nộp Exit ticket hoặc đã bàn giao P2. Không còn chờ xác nhận lại các nội dung trên.
 
@@ -107,3 +107,10 @@ Theo chỉ thị bổ sung của người dùng, chỉ cập nhật báo cáo Ng
 | Bảo mật | PASS trong phạm vi gói bàn giao và thay đổi Git của lượt chốt: gói không có ảnh, nhãn đầu vào, point cloud, .env hoặc student_pack; local/ và ZIP vẫn bị Git bỏ qua; chỉ stage báo cáo cá nhân tổng hợp |
 
 Không gửi gói qua kênh tự chọn hoặc GitHub Public. Hồ sơ chi tiết và kết quả kiểm tra giữ cục bộ; phần việc kỹ thuật P1 đã hoàn tất, hai thủ tục hành chính vẫn chờ đúng kênh và quyền truy cập. Chưa có bằng chứng để xác nhận hoàn tất hành chính hoặc nộp bài chung của nhóm.
+
+
+## Cập nhật điều phối sau khi nhận hồ sơ nhóm
+
+Bản đã pull có đủ tệp của cả 5 thành viên. `triage.json` có 40 ca đúng mẫu, không trùng và đủ bằng chứng số; không còn thiếu phần P3. Đây là kiểm tệp, không sửa lại các xác nhận và lịch sử P1 ở trên.
+
+Phần #1-8 trong bản gộp đã được đối chiếu với bản nhập P1, còn ghi “CHƯA XEM BEV/CHƯA NGHIỆM THU”. Bản FINAL được nhắc trong báo cáo không có trong workspace này; bản nhập riêng đã dọn khỏi hồ sơ nộp sau khi kiểm đủ 8 ca trong JSON chung. Cần Quang/P2 đối chiếu bản FINAL trước khi bỏ trạng thái dự thảo; không tự thay nguồn bằng chứng hoặc tạo xác nhận mới. Các gói gửi nội bộ và exit ticket vẫn giữ trạng thái chờ gửi/nộp như đã báo cáo.
