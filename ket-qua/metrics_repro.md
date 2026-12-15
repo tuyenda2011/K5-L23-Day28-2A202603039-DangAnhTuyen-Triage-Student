@@ -230,29 +230,3 @@ Nguyễn Thanh Quang xác nhận **đã bàn giao T2–T3 qua kênh nội bộ**
 Bộ trọng số 1,1,1,2,2 theo ví dụ T6 được sinh viên xác nhận dùng để **kiểm tra độ nhạy khi tăng tầm quan trọng class 4–5**, áp như nhau cho v1/v2. Không gán mức nguy hiểm, không chọn vì mức suy giảm lớn hơn. Recall và precision giảm, trong khi IDSW/Frag tăng: cần báo đồng thời các chỉ số này.
 
 Các lát chồng nhau nên không cộng đóng góp giữa các dimension. FN/GT gần gap thấp hơn phần còn lại; chưa đủ kết luận PRC. GT là nhãn thực hành; matching không xét class. Chưa thể quy 245 TP mất ròng cho MDL/LBL/SNS/PRC từ số tổng hợp hoặc ngoại suy tỷ lệ nguyên nhân của mẫu ưu tiên 40 ca. Sinh viên phải xem từng ca cục bộ và tự xác nhận; AI không nhận dữ liệu episode.
-
-## T4 — bản hoàn thiện hiện hành ngày 15/12/2026
-
-**P1 PARTIAL · GROUP SUBMISSION NOT READY.** T2–T3 và lý do weighted đã xác nhận/bàn giao theo checkpoint. 8/8 đề xuất P1; **0/8 nghiệm thu**. Đã bổ sung BEV cho tám ca và chuẩn bị **5 phản biện thật từ tệp P5 trên remote**, **0/5 xác nhận**. Trạng thái phản biện hiện là **READY_FOR_STUDENT_REVIEW**, thay trạng thái chờ đầu vào ở các checkpoint cũ.
-
-| Chỉ số checkpoint bất biến | v1 | v2 |
-| --- | --- | --- |
-| Recall | 5683/6816 | 5438/6816 |
-| Precision | 5683/5869 | 5438/5673 |
-| IDSW | 49 | 94 |
-| Fragmentation | 207 | 225 |
-| Weighted Recall | 7231/8658 | 6762/8658 |
-
-Giữ **62 passed, 0 failed, 0 skipped**, không chạy lại nghiên cứu T2–T3, không tăng test. Mẫu 44 khớp thứ tự 40/40 giữa checkpoint/evalkit/UI và bản sample nhóm trên remote. Theo chỉ thị mới ngày 15/12/2026, người dùng cho phép commit/push ba hồ sơ tổng hợp P1 ở trạng thái PARTIAL. Nhánh công bố được chuẩn bị riêng từ origin/main tại 1d3d7bdffd10, giữ nguyên workspace main; không pull/merge hay sửa phần P2–P5. Đây là cập nhật tiến độ, chưa phải tuyên bố nghiệm thu hoặc nộp bài cuối.
-
-Đã đo thêm các điểm XY lấy mẫu trong hình chữ nhật BEV của nhãn/v1/v2, mật độ trong/ngoài hộp, độ lệch tâm điểm, trục PCA và sai góc modulo 180°, IoU v1-v2 và chênh lệch ứng viên ghép, trên các frame trước–trong–sau. Chúng bổ sung các phép đo support 3D/tốc độ/size/tâm/yaw/class/score/IDSW/gap/đồng thời đã có. **Không đồng nhất điểm BEV XY đã lấy mẫu với số điểm support 3D**. PCA có thể lẫn nền/vật lân cận, không phân biệt đầu/đuôi hoặc kiểm chiều cao. Ứng viên IoU khi không khớp chưa phải correspondence được xác nhận. Không dùng ngưỡng PCA/mật độ/đồng thuận mô hình để tự kết luận nguyên nhân.
-
-Đã lấp phần thiếu phép đo BEV cho **8/8** phiếu; **0/6** ca thiếu chứng cứ được nâng thành kết luận chắc chắn. Giữ **6 ca thiếu chứng cứ và 2 đề xuất tạm**. Mỗi ca có mã tạm có căn cứ, số đo, ủng hộ/phản bác, giả thuyết cạnh tranh, giới hạn và điểm sinh viên cần quyết định. Phân loại dùng so sánh mô tả đa kênh chưa hiệu chuẩn, không tra nguyên nhân theo loại lỗi; kênh dữ liệu chưa được chứng minh độc lập thống kê. Bộ kiểm chữ số chỉ xác minh định dạng.
-
-Nguồn phản biện: `ket-qua/triage_P5_DangAnhTuyen.json` ở commit remote `1fab4391e232`, đã snapshot và hash cục bộ; đủ năm ca khác P1, thuộc phần P5 theo TEAM, sample mã 44 khớp 40/40. Đối chiếu chương trình tạo 0 dự thảo đồng ý tạm và 5 đề nghị xem xét lại; đây chưa là kết luận phản biện được sinh viên xác nhận. Chương trình kiểm các trường số nhận diện được theo độ chính xác viết trong nguồn; số khác/lập luận vẫn phải xem lại. Không sửa mã hoặc evidence gốc của P5, không giả định P5 đã được coach nghiệm thu.
-
-Validator P1 **PASS_FORMAT_ONLY**: đúng tám ca đầu, đủ mã/trường/evidence có số, không trùng ID. Chrome/Playwright đã thực thi Chèn số liệu 8/8; xuất/nhập lại qua UI chính thức, localStorage qua tải lại PASS. Phiên liên tục kiểm cả điều hướng/frame/nguồn của năm phản biện và chặn xuất khi thiếu xác nhận. Không chụp ảnh, trace hoặc gửi dữ liệu chi tiết ra AI. HTML/evalkit/tests/gói đầu vào và phần P2–P5 giữ nguyên.
-
-Phiên hiện hành: `http://127.0.0.1:8844/`; chọn P1 hoặc Phản biện. Mã/số/evidence đã điền; bên trái nêu điểm cần kiểm và quyết định, bên phải là viewer chính thức. Chỉ sinh viên tự xem, chỉnh và xác nhận. Ledger tách dự thảo/xác nhận; xuất P1 sau đủ 8, phản biện sau đủ 5. Chưa có bản xuất P1 đã nghiệm thu. Dữ liệu riêng nằm tại `local/p1/completion-20261215/`, không stage hoặc gửi GitHub.
-
-Báo cáo cá nhân/bài học/Exit ticket ghi theo xác nhận thật. Hiện chưa có bài học hay Exit ticket hoàn tất được xác nhận; tài liệu ôn ba câu đã sẵn sàng. T2–T3 đã bàn giao; phần bổ sung T4 và phản biện chỉ chuẩn bị bàn giao, chưa tuyên bố đã chuyển P2–P5. Xem báo cáo thiếu sót nhóm/rubric trong thư mục completion. Repo hiện public và tài khoản kết nối có quyền push; chưa có bằng chứng coach xác nhận chính sách repo/kênh nộp. Giữ **WAITING_FOR_COACH** cho chính sách; không tự đổi quyền hoặc phát hành dữ liệu chi tiết. Không tự chấm điểm hoặc nhận 100/100.
