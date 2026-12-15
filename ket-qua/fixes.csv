@@ -1,0 +1,9 @@
+op,seq,track,a1,a2,a3,a4
+set_class,sequence_02,1291,1,,,
+set_class,sequence_05,1199,2,,,
+set_size,sequence_05,1145,9.9,2.41,3.3,
+set_size,sequence_02,1140,11.99,2.79,3.23,
+set_yaw,sequence_05,1424,30,1.3468,,
+set_yaw,sequence_01,1116,0,1.543,,
+delete_label,sequence_01,1434,55,59,,
+delete_label,sequence_05,1215,9,13,,

@@ -1,0 +1,202 @@
+[
+  {
+    "ep": "01-cls-L1339-43",
+    "root_cause": "MDL",
+    "evidence": "DỰ THẢO TỰ ĐỘNG; CHƯA XEM BEV/CHƯA NGHIỆM THU. Đề xuất tạm MDL; INSUFFICIENT_EVIDENCE. Điểm LiDAR min/median=125.0/125.0; khoảng cách median=36.73 m; v2 TP/GT=1/1. Ủng hộ: context yaw_step_deg: label=0.991217, v1=5.23683, v2=5.23683 deg; context ego_center_step_m: label=0.621907, v1=0.813973, v2=0.813973 m; points median before/during/after=80/125/155. Phản bác: context lwh_step_m: label=1.08883, v1=0.869698, v2=0.869698 m; same-label TP/GT v1=1/1, v2=1/1; yaw_deg residual median v1=0.676932, v2=0.676932; size_log_ratio residual median v1=0.0596331, v2=0.0596331; center_m residual median v1=0.333623, v2=0.333623; IDSW v1/v2=1/1. Cạnh tranh: PRC: non-nominal timestamp steps during=1; nominal=1000 ms; SNS: other tracks points drop in both comparisons=3/25; LBL: context lwh_step_m: label=1.08883, v1=0.869698, v2=0.869698 m. Phân biệt tiếp: Compare BEV LiDAR surfaces against labels and both models at the prepared frames; inspect pre/post association. Channels separate geometry, semantics, paired versions, association, target/other-track support and timing. Statistical independence is not established. Votes are descriptive, not a trained/calibrated classifier. BEV XY lấy mẫu (khác support 3D): điểm trong hình chữ nhật nhãn trung vị trước/trong/sau=6.0/21.0/13.0; số điểm toàn cảnh trung vị=3000.0/3000.0/3000.0; sai khác trục PCA nhãn trong episode=40.226603935157755 độ (mod 180); IoU v1-v2 trong episode trung vị=0.9999999999999966. PCA có thể lẫn vật lân cận; điểm XY không đo chiều cao hoặc hướng đầu/đuôi. Các phép đo này bổ sung kiểm tra, chưa chứng minh nguyên nhân."
+  },
+  {
+    "ep": "03-size-L1251-21",
+    "root_cause": "PRC",
+    "evidence": "DỰ THẢO TỰ ĐỘNG; CHƯA XEM BEV/CHƯA NGHIỆM THU. Đề xuất tạm PRC; INSUFFICIENT_EVIDENCE. Điểm LiDAR min/median=89.0/89.0; khoảng cách median=66.44 m; v2 TP/GT=1/1. Ủng hộ: ego gaps during/context=1/1; non-nominal timestamp steps during=1; nominal=1000 ms. Phản bác: other-track error rates before/during/after=0.212329/0.115385/0.946667. Cạnh tranh: MDL: size_log_ratio residual median v1=0.0348844, v2=0.512956; LBL: chưa có ủng hộ; chưa loại trừ; SNS: chưa có ủng hộ; chưa loại trừ. Phân biệt tiếp: Verify timestamp alignment, ego availability and synchronized onset across independent tracks. Channels separate geometry, semantics, paired versions, association, target/other-track support and timing. Statistical independence is not established. Votes are descriptive, not a trained/calibrated classifier. BEV XY lấy mẫu (khác support 3D): điểm trong hình chữ nhật nhãn trung vị trước/trong/sau=None/0.0/None; số điểm toàn cảnh trung vị=3000.0/3000.0/3000.0; sai khác trục PCA nhãn trong episode=None độ (mod 180); IoU v1-v2 trong episode trung vị=0.619977621808565. PCA có thể lẫn vật lân cận; điểm XY không đo chiều cao hoặc hướng đầu/đuôi. Các phép đo này bổ sung kiểm tra, chưa chứng minh nguyên nhân."
+  },
+  {
+    "ep": "01-id-L1106-55",
+    "root_cause": "MDL",
+    "evidence": "DỰ THẢO TỰ ĐỘNG; CHƯA XEM BEV/CHƯA NGHIỆM THU. Đề xuất tạm MDL; INSUFFICIENT_EVIDENCE. Điểm LiDAR min/median=1448.0/1448.0; khoảng cách median=6.81 m; v2 TP/GT=1/1. Ủng hộ: context yaw_step_deg: label=1.1631, v1=5.01911, v2=5.01911 deg; context lwh_step_m: label=0.190657, v1=0.301301, v2=0.301301 m; context ego_center_step_m: label=0.0547982, v1=0.147145, v2=0.147145 m; points median before/during/after=0/1448/1434. Phản bác: same-label TP/GT v1=1/1, v2=1/1; yaw_deg residual median v1=2.82957, v2=2.82957; size_log_ratio residual median v1=0.0270161, v2=0.0270161; center_m residual median v1=0.0487955, v2=0.0487955; IDSW v1/v2=1/1. Cạnh tranh: PRC: non-nominal timestamp steps during=1; nominal=1000 ms; SNS: other tracks points drop in both comparisons=4/24; LBL: chưa có ủng hộ; chưa loại trừ. Phân biệt tiếp: Compare BEV LiDAR surfaces against labels and both models at the prepared frames; inspect pre/post association. Channels separate geometry, semantics, paired versions, association, target/other-track support and timing. Statistical independence is not established. Votes are descriptive, not a trained/calibrated classifier. BEV XY lấy mẫu (khác support 3D): điểm trong hình chữ nhật nhãn trung vị trước/trong/sau=0.0/104.0/104.0; số điểm toàn cảnh trung vị=3000.0/3000.0/3000.0; sai khác trục PCA nhãn trong episode=28.779243740354445 độ (mod 180); IoU v1-v2 trong episode trung vị=1.0. PCA có thể lẫn vật lân cận; điểm XY không đo chiều cao hoặc hướng đầu/đuôi. Các phép đo này bổ sung kiểm tra, chưa chứng minh nguyên nhân."
+  },
+  {
+    "ep": "01-id-L1106-26",
+    "root_cause": "MDL",
+    "evidence": "DỰ THẢO TỰ ĐỘNG; CHƯA XEM BEV/CHƯA NGHIỆM THU. Đề xuất tạm MDL; TENTATIVE_UNCALIBRATED. Điểm LiDAR min/median=89.0/89.0; khoảng cách median=35.77 m; v2 TP/GT=1/1. Ủng hộ: context yaw_step_deg: label=6.69215, v1=6.82966, v2=7.04738 deg; context lwh_step_m: label=0.50712, v1=0.836228, v2=1.15379 m; context ego_center_step_m: label=13.2754, v1=13.3809, v2=20.51 m; IDSW v1/v2=0/1; points median before/during/after=95/89/76. Phản bác: same-label TP/GT v1=1/1, v2=1/1; yaw_deg residual median v1=1.21383, v2=1.21383; size_log_ratio residual median v1=0.040166, v2=0.040166; center_m residual median v1=0.205139, v2=0.205139. Cạnh tranh: PRC: non-nominal timestamp steps during=1; nominal=1000 ms; SNS: other tracks points drop in both comparisons=4/23; LBL: chưa có ủng hộ; chưa loại trừ. Phân biệt tiếp: Compare BEV LiDAR surfaces against labels and both models at the prepared frames; inspect pre/post association. Channels separate geometry, semantics, paired versions, association, target/other-track support and timing. Statistical independence is not established. Votes are descriptive, not a trained/calibrated classifier. BEV XY lấy mẫu (khác support 3D): điểm trong hình chữ nhật nhãn trung vị trước/trong/sau=4.0/11.0/5.0; số điểm toàn cảnh trung vị=3000.0/3000.0/3000.0; sai khác trục PCA nhãn trong episode=3.18232843119506 độ (mod 180); IoU v1-v2 trong episode trung vị=0.9999999999999983. PCA có thể lẫn vật lân cận; điểm XY không đo chiều cao hoặc hướng đầu/đuôi. Các phép đo này bổ sung kiểm tra, chưa chứng minh nguyên nhân."
+  },
+  {
+    "ep": "05-yaw-L1424-31",
+    "root_cause": "LBL",
+    "evidence": "DỰ THẢO TỰ ĐỘNG; CHƯA XEM BEV/CHƯA NGHIỆM THU. Đề xuất tạm LBL; INSUFFICIENT_EVIDENCE. Điểm LiDAR min/median=62.0/298.0; khoảng cách median=22.21 m; v2 TP/GT=5/5. Ủng hộ: context yaw_step_deg: label=179.622, v1=5.10505, v2=5.10505 deg; context ego_center_step_m: label=3.72955, v1=2.89514, v2=2.89514 m. Phản bác: context lwh_step_m: label=0.29977, v1=0.492226, v2=0.492226 m; context class flips L/v1/v2=0/0/0. Cạnh tranh: PRC: non-nominal timestamp steps during=3; nominal=1000 ms; MDL: context lwh_step_m: label=0.29977, v1=0.492226, v2=0.492226 m; SNS: chưa có ủng hộ; chưa loại trừ. Phân biệt tiếp: Inspect physical LiDAR support for label shape/class/center; predictions are not ground truth. Channels separate geometry, semantics, paired versions, association, target/other-track support and timing. Statistical independence is not established. Votes are descriptive, not a trained/calibrated classifier. BEV XY lấy mẫu (khác support 3D): điểm trong hình chữ nhật nhãn trung vị trước/trong/sau=None/13.0/None; số điểm toàn cảnh trung vị=3000.0/3000.0/3000.0; sai khác trục PCA nhãn trong episode=12.790221405937487 độ (mod 180); IoU v1-v2 trong episode trung vị=0.9999999999999983. PCA có thể lẫn vật lân cận; điểm XY không đo chiều cao hoặc hướng đầu/đuôi. Các phép đo này bổ sung kiểm tra, chưa chứng minh nguyên nhân."
+  },
+  {
+    "ep": "01-id-L1378-50",
+    "root_cause": "SNS",
+    "evidence": "DỰ THẢO TỰ ĐỘNG; CHƯA XEM BEV/CHƯA NGHIỆM THU. Đề xuất tạm SNS; TENTATIVE_UNCALIBRATED. Điểm LiDAR min/median=1172.0/1172.0; khoảng cách median=10.27 m; v2 TP/GT=1/1. Ủng hộ: other tracks points drop in both comparisons=7/28; other-track error rates before/during/after=0.387755/0.405405/0.348624. Phản bác: points median before/during/after=0/1172/2601. Cạnh tranh: LBL: context yaw_step_deg: label=2.11421, v1=2.07411, v2=2.07411 deg; context ego_center_step_m: label=8.01459, v1=5.48784, v2=5.48784 m; PRC: other-track error rates before/during/after=0.387755/0.405405/0.348624; MDL: context lwh_step_m: label=0.312853, v1=0.372356, v2=0.372356 m; points median before/during/after=0/1172/2601. Phân biệt tiếp: Check raw-return density and independent tracks outside cuboids; support counts alone cannot isolate sensor loss. Channels separate geometry, semantics, paired versions, association, target/other-track support and timing. Statistical independence is not established. Votes are descriptive, not a trained/calibrated classifier. BEV XY lấy mẫu (khác support 3D): điểm trong hình chữ nhật nhãn trung vị trước/trong/sau=0.0/110.0/184.0; số điểm toàn cảnh trung vị=3000.0/3000.0/3000.0; sai khác trục PCA nhãn trong episode=8.657289892454287 độ (mod 180); IoU v1-v2 trong episode trung vị=1.0. PCA có thể lẫn vật lân cận; điểm XY không đo chiều cao hoặc hướng đầu/đuôi. Các phép đo này bổ sung kiểm tra, chưa chứng minh nguyên nhân."
+  },
+  {
+    "ep": "03-id-L1108-5",
+    "root_cause": "PRC",
+    "evidence": "DỰ THẢO TỰ ĐỘNG; CHƯA XEM BEV/CHƯA NGHIỆM THU. Đề xuất tạm PRC; INSUFFICIENT_EVIDENCE. Điểm LiDAR min/median=1416.0/1416.0; khoảng cách median=7.4 m; v2 TP/GT=1/1. Ủng hộ: ego gaps during/context=1/1; non-nominal timestamp steps during=1; nominal=1000 ms. Phản bác: other-track error rates before/during/after=0.0208333/0.15/0.237288. Cạnh tranh: MDL: context yaw_step_deg: label=1.04851, v1=1.9366, v2=1.9366 deg; context lwh_step_m: label=0.634668, v1=0.694283, v2=0.694283 m; context ego_center_step_m: label=1.36821, v1=1.65559, v2=1.65559 m; points median before/during/after=1401/1416/874; SNS: other tracks points drop in both comparisons=2/2; LBL: chưa có ủng hộ; chưa loại trừ. Phân biệt tiếp: Verify timestamp alignment, ego availability and synchronized onset across independent tracks. Channels separate geometry, semantics, paired versions, association, target/other-track support and timing. Statistical independence is not established. Votes are descriptive, not a trained/calibrated classifier. BEV XY lấy mẫu (khác support 3D): điểm trong hình chữ nhật nhãn trung vị trước/trong/sau=86.0/74.0/44.0; số điểm toàn cảnh trung vị=3000.0/3000.0/3000.0; sai khác trục PCA nhãn trong episode=8.086227460726207 độ (mod 180); IoU v1-v2 trong episode trung vị=1.0000000000000009. PCA có thể lẫn vật lân cận; điểm XY không đo chiều cao hoặc hướng đầu/đuôi. Các phép đo này bổ sung kiểm tra, chưa chứng minh nguyên nhân."
+  },
+  {
+    "ep": "05-id-P20327-33",
+    "root_cause": "PRC",
+    "evidence": "DỰ THẢO TỰ ĐỘNG; CHƯA XEM BEV/CHƯA NGHIỆM THU. Đề xuất tạm PRC; INSUFFICIENT_EVIDENCE. Điểm LiDAR min/median=62.0/62.0; khoảng cách median=62.79 m; v2 TP/GT=3/3. Ủng hộ: non-nominal timestamp steps during=2; nominal=1000 ms; other-track error rates before/during/after=0.145161/0.272727/0.125. Phản bác: ego gaps during/context=0/1. Cạnh tranh: SNS: other tracks points drop in both comparisons=1/7; other-track error rates before/during/after=0.145161/0.272727/0.125; MDL: context yaw_step_deg: label=3.1971, v1=3.32316, v2=3.32316 deg; context lwh_step_m: label=0.442137, v1=0.850249, v2=0.850249 m; points median before/during/after=52/62/104; LBL: context ego_center_step_m: label=14.6723, v1=13.2664, v2=13.2664 m. Phân biệt tiếp: Verify timestamp alignment, ego availability and synchronized onset across independent tracks. Channels separate geometry, semantics, paired versions, association, target/other-track support and timing. Statistical independence is not established. Votes are descriptive, not a trained/calibrated classifier. BEV XY lấy mẫu (khác support 3D): điểm trong hình chữ nhật nhãn trung vị trước/trong/sau=None/0.0/None; số điểm toàn cảnh trung vị=3000.0/3000.0/3000.0; sai khác trục PCA nhãn trong episode=None độ (mod 180); IoU v1-v2 trong episode trung vị=1.000000000000002. PCA có thể lẫn vật lân cận; điểm XY không đo chiều cao hoặc hướng đầu/đuôi. Các phép đo này bổ sung kiểm tra, chưa chứng minh nguyên nhân."
+  },
+  {
+    "ep": "01-cls-L1116-0",
+    "root_cause": "LBL",
+    "evidence": "Frame 0–8, 9 frame có sự kiện, IoU BEV trung bình 0,863, trung vị 157,0 điểm LiDAR trong hộp, cách xe thu khoảng 25,2 m. Lệch class nhãn→v2: 2→1 (9 frame). Có 1 class nhãn trong cửa sổ. V1 khớp 9/9 frame, đồng ý với nhãn 0 và với v2 9. Nghi nhãn sai class. Cần đối chiếu hình dạng BEV và class ở frame lân cận để loại khả năng hai model cùng nhầm."
+  },
+  {
+    "ep": "05-yaw-L1184-6",
+    "root_cause": "MDL",
+    "evidence": "Frame 6–9, 4 frame có sự kiện, IoU BEV trung bình 0,748, trung vị 11,5 điểm LiDAR trong hộp, cách xe thu khoảng 63,3 m. Lệch yaw nhãn–v2 trung vị 179,6°, bước nhảy yaw nhãn lớn nhất 10,0°. V1 lệch nhãn trung vị 0,4° trên 4/4 frame có cặp. Nghi v2 sai hướng. Kiểm chiều di chuyển đã bù ego so với yaw của nhãn và hai bản dự đoán để loại lỗi nhãn."
+  },
+  {
+    "ep": "01-id-L1379-50",
+    "root_cause": "MDL",
+    "evidence": "Frame 50–50, 1 frame có sự kiện, IoU BEV trung bình 0,899, trung vị 6,0 điểm LiDAR trong hộp, cách xe thu khoảng 37,5 m. Phía nhãn đổi liên kết giữa 2 ID; 0 khoảng đứt trong cửa sổ và 3 track/phía có cờ ID gần đó. V1 khớp 1/1 sự kiện, với 1 ID dự đoán trên các frame có cặp. Tốc độ bước cực đại trên track nhãn 0,1 m/s. Nghi v2 đổi ID trên cùng track nhãn. So liên kết trước/sau lần đổi và tâm hai vật thể đã bù ego để loại lỗi ID nhãn."
+  },
+  {
+    "ep": "04-id-L1361-39",
+    "root_cause": "MDL",
+    "evidence": "Frame 39–39, 1 frame có sự kiện, IoU BEV trung bình 0,915, trung vị 270,0 điểm LiDAR trong hộp, cách xe thu khoảng 37,6 m. Phía nhãn đổi liên kết giữa 2 ID; 0 khoảng đứt trong cửa sổ và 4 track/phía có cờ ID gần đó. V1 khớp 1/1 sự kiện, với 1 ID dự đoán trên các frame có cặp. Tốc độ bước cực đại trên track nhãn 9,5 m/s. Tốc độ bước cực đại trên track v2 12,9 m/s. Nghi v2 đổi ID trên cùng track nhãn. So liên kết trước/sau lần đổi và tâm hai vật thể đã bù ego để loại lỗi ID nhãn."
+  },
+  {
+    "ep": "01-cls-L1434-58",
+    "root_cause": "LBL",
+    "evidence": "Frame 58–59, 2 frame có sự kiện, IoU BEV trung bình 0,807, trung vị 156,5 điểm LiDAR trong hộp, cách xe thu khoảng 34,1 m. Lệch class nhãn→v2: 1→2 (2 frame). Có 1 class nhãn trong cửa sổ. V1 khớp 2/2 frame, đồng ý với nhãn 0 và với v2 2. Nghi nhãn sai class. Cần đối chiếu hình dạng BEV và class ở frame lân cận để loại khả năng hai model cùng nhầm."
+  },
+  {
+    "ep": "03-id-L1329-51",
+    "root_cause": "MDL",
+    "evidence": "Frame 51–51, 1 frame có sự kiện, IoU BEV trung bình 0,907, trung vị 78,0 điểm LiDAR trong hộp, cách xe thu khoảng 22,2 m. Phía nhãn đổi liên kết giữa 2 ID; 0 khoảng đứt trong cửa sổ và 3 track/phía có cờ ID gần đó. V1 khớp 1/1 sự kiện, với 1 ID dự đoán trên các frame có cặp. Tốc độ bước cực đại trên track nhãn 0,1 m/s. Tốc độ bước cực đại trên track v2 0,1 m/s. Nghi v2 đổi ID trên cùng track nhãn. So liên kết trước/sau lần đổi và tâm hai vật thể đã bù ego để loại lỗi ID nhãn."
+  },
+  {
+    "ep": "03-id-L1329-47",
+    "root_cause": "SNS",
+    "evidence": "Frame 47–47, 1 frame có sự kiện, IoU BEV trung bình 0,948, trung vị 0,0 điểm LiDAR trong hộp, cách xe thu khoảng 22,2 m. Phía nhãn đổi liên kết giữa 2 ID; 0 khoảng đứt trong cửa sổ và 7 track/phía có cờ ID gần đó. V1 khớp 1/1 sự kiện, với 1 ID dự đoán trên các frame có cặp. Tốc độ bước cực đại trên track nhãn 0,1 m/s. Mã tạm SNS vì điểm hỗ trợ rất thưa trên phía có cờ. Đối chiếu mật độ điểm quanh lần đổi ID và so v1 để tách lỗi tracker."
+  },
+  {
+    "ep": "04-id-P20072-16",
+    "root_cause": "MDL",
+    "evidence": "Frame 16–16, 1 frame có sự kiện, IoU BEV trung bình 0,708, trung vị 12,0 điểm LiDAR trong hộp, cách xe thu khoảng 43,0 m. Phía dự đoán đổi liên kết giữa 2 ID; 0 khoảng đứt trong cửa sổ và 4 track/phía có cờ ID gần đó. V1 khớp 1/1 sự kiện, với 1 ID dự đoán trên các frame có cặp. Tốc độ bước cực đại trên track nhãn 6,3 m/s. Tốc độ bước cực đại trên track v2 9,8 m/s. Mã tạm MDL vì một ID v2 khớp các ID nhãn khác nhau. Đối chiếu hai cụm điểm trước/sau để phân biệt tracker chuyển vật thể với việc nhãn tách track."
+  },
+  {
+    "ep": "04-yaw-L1362-35",
+    "root_cause": "SNS",
+    "evidence": "yaw 3 frame (f35–f37) trên track nhãn 1362 dài 4 frame; điểm LiDAR trong hộp trung vị 37, nhỏ nhất 11; cách xe 24.03 m; không sát khoảng đứt; tốc độ 9.614 m/s; score 0.717; IoU 0.709; ID bên kia 20228; nhảy l×w nhãn 0.34 m²; nhảy hướng nhãn 6.9°; lwh nhãn 2.17×0.77×1.23; lwh dự đoán 2.16×0.75×1.22; class nhãn 4 / dự đoán 4; 4 episode khác cùng khoảng frame.Số điểm LiDAR giảm rõ rệt trong khoảng xảy ra lỗi so với các frame lân cận, làm giảm khả năng nhận diện vật thể."
+  },
+  {
+    "ep": "05-id-P20038-16",
+    "root_cause": "PRC",
+    "evidence": "id 1 frame (f16–f16) trên track dự đoán 20038 dài 17 frame; điểm LiDAR trong hộp trung vị 51, nhỏ nhất 51; cách xe 34.26 m; không sát khoảng đứt; score 0.947; IoU 0.753; ID bên kia 1142/1186; 10 episode khác cùng khoảng frame. Nhiều track xuất hiện lỗi đồng thời gần khoảng đứt dữ liệu, nghi ngờ sai lệch trong quá trình đồng bộ hoặc xử lý frame."
+  },
+  {
+    "ep": "02-cls-L1291-30",
+    "root_cause": "LBL",
+    "evidence": "cls 7 frame (f30–f36) trên track nhãn 1291 dài 7 frame; điểm LiDAR trong hộp trung vị 77, nhỏ nhất 12; cách xe 39.27 m; không sát khoảng đứt; tốc độ 11.138 m/s; score 0.822; IoU 0.768; ID bên kia 20175; nhảy l×w nhãn 1.12 m²; nhảy hướng nhãn 7.4°; lwh nhãn 4.03×1.76×1.59; lwh dự đoán 3.92×1.75×1.61; class nhãn 1 / dự đoán 2; 6 episode khác cùng khoảng frame."
+  },
+  {
+    "ep": "05-cls-L1199-8",
+    "root_cause": "LBL",
+    "evidence": "cls 4 frame (f8–f11) trên track nhãn 1199 dài 4 frame; điểm LiDAR trong hộp trung vị 465.5, nhỏ nhất 35; cách xe 24.76 m; không sát khoảng đứt; tốc độ 8.351 m/s; score 0.904; IoU 0.797; ID bên kia 20092; nhảy l×w nhãn 0.49 m²; nhảy hướng nhãn 1.2°; lwh nhãn 4.42×1.73×1.41; lwh dự đoán 4.47×1.72×1.43; class nhãn 2 / dự đoán 1; 22 episode khác cùng khoảng frame."
+  },
+  {
+    "ep": "05-size-L1145-3",
+    "root_cause": "LBL",
+    "evidence": "size 1 frame (f3–f3) trên track nhãn 1145 dài 1 frame; điểm LiDAR trong hộp trung vị 32, nhỏ nhất 32; cách xe 58.15 m; sát khoảng đứt dữ liệu; score 0.635; IoU 0.496; ID bên kia 20046; nhảy l×w nhãn 0 m²; nhảy hướng nhãn 0°; lwh nhãn 9.9×2.41×3.3; lwh dự đoán 6.26×2.4×3.26; class nhãn 3 / dự đoán 3; 5 episode khác cùng khoảng frame. Quan sát BEV qua các frame cho thấy hộp nhãn không phù hợp với hình dạng vật thể, trong khi các điểm LiDAR vẫn thể hiện vật thể ổn định."
+  },
+  {
+    "ep": "02-id-L1120-6",
+    "root_cause": "MDL",
+    "evidence": "id 1 frame (f6–f6) trên track nhãn 1120 dài 14 frame; điểm LiDAR trong hộp trung vị 50, nhỏ nhất 50; cách xe 30.83 m; không sát khoảng đứt; tốc độ 1.158 m/s; score 0.741; IoU 0.738; ID bên kia 20021/20042; nhảy l×w nhãn 0.28 m²; nhảy hướng nhãn 35.4°; 11 episode khác cùng khoảng frame.Nhãn bám sát vật thể và dữ liệu LiDAR vẫn đủ thông tin, nhưng mô hình không duy trì được dự đoán ổn định."
+  },
+  {
+    "ep": "02-size-L1140-4",
+    "root_cause": "LBL",
+    "evidence": "size 9 frame (f4–f13) trên track nhãn 1140 dài 10 frame; điểm LiDAR trong hộp trung vị 582.5, nhỏ nhất 60; cách xe 38.31 m; không sát khoảng đứt; tốc độ 6.401 m/s; score 0.919; IoU 0.565; ID bên kia 20040; nhảy l×w nhãn 8.4 m²; nhảy hướng nhãn 6.3°; lwh nhãn 11.99×2.79×3.23; lwh dự đoán 7.33×2.84×3.25; class nhãn 3 / dự đoán 3; 45 episode khác cùng khoảng frame.Quan sát BEV qua các frame cho thấy hộp nhãn không phù hợp với hình dạng vật thể, trong khi các điểm LiDAR vẫn thể hiện vật thể ổn định."
+  },
+  {
+    "ep": "04-id-L1259-25",
+    "root_cause": "PRC",
+    "evidence": "id 1 frame (f25–f25) trên track nhãn 1259 dài 7 frame; điểm LiDAR trong hộp trung vị 15, nhỏ nhất 15; cách xe 44.93 m; không sát khoảng đứt; tốc độ 0.12 m/s; score 0.548; IoU 0.883; ID bên kia 20139/20201; nhảy l×w nhãn 0.2 m²; nhảy hướng nhãn 3°; 9 episode khác cùng khoảng frame. \tNhiều track xuất hiện lỗi đồng thời gần khoảng đứt dữ liệu, nghi ngờ sai lệch trong quá trình đồng bộ hoặc xử lý frame."
+  },
+  {
+    "ep": "03-fp-P20133-23",
+    "root_cause": "LBL",
+    "evidence": "fp 8 frame (f23–f30) trên track dự đoán 20133 (dài 23 frame): cụm LiDAR dày (148.0 điểm, min 49) và track ổn định 23 frame (score 0.954) nhưng thiếu hộp nhãn; trung vị 148.0 điểm (min 49), cách 29.02 m, score 0.954."
+  },
+  {
+    "ep": "03-miss-L1262-27",
+    "root_cause": "SNS",
+    "evidence": "miss 3 frame (f27–f29) trên track nhãn 1262 (dài 39 frame): tín hiệu LiDAR yếu trong f27–f29 (trung vị 17.0 điểm, cách 32.18 m); trung vị 17.0 điểm (min 15), cách 32.18 m."
+  },
+  {
+    "ep": "04-fp-P20285-39",
+    "root_cause": "SNS",
+    "evidence": "fp 3 frame (f39–f41) trên track dự đoán 20285 (dài 3 frame): điểm LiDAR thưa/khuất (trung vị 0.0 điểm, min 0 điểm, cách 9.88 m); trung vị 0.0 điểm (min 0), cách 9.88 m, score 0.417."
+  },
+  {
+    "ep": "03-miss-L1335-39",
+    "root_cause": "SNS",
+    "evidence": "miss 12 frame (f39–f50) trên track nhãn 1335 (dài 21 frame): điểm LiDAR thưa/khuất (trung vị 0.0 điểm, min 0 điểm, cách 38.66 m); trung vị 0.0 điểm (min 0), cách 38.66 m."
+  },
+  {
+    "ep": "04-miss-L1246-20",
+    "root_cause": "MDL",
+    "evidence": "miss 4 frame (f20–f24) trên track nhãn 1246 (dài 8 frame): vật thể LiDAR rõ (590.0 điểm, min 64, cách 14.91 m) nhưng mô hình bỏ sót 4 frame; trung vị 590.0 điểm (min 64), cách 14.91 m."
+  },
+  {
+    "ep": "03-fp-P20123-22",
+    "root_cause": "PRC",
+    "evidence": "fp 4 frame (f22–f25) trên track dự đoán 20123 (dài 5 frame): sát khoảng đứt dữ liệu (ego=null), gián đoạn tracking 4 frame; trung vị 450.5 điểm (min 27), cách 16.99 m, score 0.847."
+  },
+  {
+    "ep": "04-miss-L1393-52",
+    "root_cause": "MDL",
+    "evidence": "miss 3 frame (f52–f55) trên track nhãn 1393 (dài 5 frame): vật thể LiDAR rõ (90.0 điểm, min 26, cách 16.77 m) nhưng mô hình bỏ sót 3 frame; trung vị 90.0 điểm (min 26), cách 16.77 m."
+  },
+  {
+    "ep": "01-miss-L1242-22",
+    "root_cause": "MDL",
+    "evidence": "miss 5 frame (f22–f27) trên track nhãn 1242 (dài 6 frame): vật thể LiDAR rõ (40.5 điểm, min 14, cách 21.9 m) nhưng mô hình bỏ sót 5 frame; trung vị 40.5 điểm (min 14), cách 21.9 m."
+  },
+  {
+    "ep": "03-miss-L1336-39",
+    "root_cause": "SNS",
+    "evidence": "P5, #33: Chọn SNS vì cả v1/v2 miss 12/12 frame 39–50, điểm trong hộp đều 0 dù xa trung vị chỉ 18.91 m. BEV ở 39,43,50 không thấy cụm trong hộp hoặc vùng mở rộng mỗi cạnh 1 m; đến frame 51 có lại 46 điểm và cả hai bản khớp IoU 0.910. Nhãn ổn định, yaw nhảy tối đa 2.1 độ, không sát gap. Cần LiDAR đầy đủ hoặc quan sát che khuất để phân biệt với nhãn lệch hay lỗi đồng bộ nội dung. Số điểm XY hiển thị không thay thế support.csv."
+  },
+  {
+    "ep": "03-miss-L1245-22",
+    "root_cause": "SNS",
+    "evidence": "P5, #34: Chọn SNS: v1/v2 cùng miss 3/3 frame 22–24, điểm trong hộp đều 0, xa trung vị 46.17 m. Trên BEV 21–24, frame 21 còn cụm điểm và cả hai bản khớp IoU 0.895; sau đó hộp rời vùng có điểm. Vùng mở rộng mỗi cạnh 1 m tại 22,23,24 chỉ có 1,1,0 điểm XY hiển thị. Có gap tại 21, nhưng miss quanh gap toàn sequence là 63/263, ngoài gap 267/892; timestamp CSV cũng khớp ego. Vẫn cần kiểm LiDAR đầy đủ để loại khả năng lệch nội dung sau gap."
+  },
+  {
+    "ep": "05-miss-L1215-9",
+    "root_cause": "LBL",
+    "evidence": "P5, #35: Tạm chọn LBL vì track chỉ có 5 frame 9–13, kích thước không đổi, tốc độ bù ego 0.001 m/s nhưng không có điểm hỗ trợ ở cả 5 frame; cả v1/v2 đều miss. Xa trung vị 24.68 m. BEV ở 9,10,11,13 không thấy cụm trong hộp hoặc vùng mở rộng mỗi cạnh 1 m, còn vật thể lân cận vẫn có điểm và dự đoán. Frame 11 chỉ 2/42 hộp nhãn có 0 điểm, không sát gap. Tuy nhiên, che khuất cũng có thể gây hiện tượng này. Cần LiDAR đầy đủ hoặc quan sát bổ sung trước khi kết luận nhãn thừa; chưa đề xuất xóa nhãn."
+  },
+  {
+    "ep": "04-miss-L1130-1",
+    "root_cause": "MDL",
+    "evidence": "P5, #36: Chọn MDL vì v2 miss cả frame 1–3, còn v1 khớp frame 1,2 với IoU 0.845,0.847. BEV 1–4 cho thấy cụm điểm ở hai frame đầu, số điểm trong hộp là 136,83. Frame 3 chỉ còn 19 điểm và cả hai bản miss nên có thể do SNS. Xa trung vị 18.58 m, nhãn nhảy diện tích 0.24 m² và yaw 7.0 độ. Track hết trước gap 4; tỷ lệ miss quanh gap là 31/179, ngoài gap 320/1243. Timestamp CSV khớp ego, nhưng chưa loại được mọi lỗi đồng bộ nội dung. Chưa quy chắc frame 3 cho mô hình."
+  },
+  {
+    "ep": "04-miss-L1192-10",
+    "root_cause": "SNS",
+    "evidence": "P5, #37: Chọn SNS: cả hai bản miss 3/3 frame 10–12, điểm trong hộp đều 0, khoảng cách lần lượt 15.05,36.06,57.68 m. Đã xem BEV 9–12: frame 9 còn cụm rõ, có 1193 điểm và cả hai bản khớp IoU 0.893; từ 10–12 không thấy cụm trong hộp hoặc vùng mở rộng mỗi cạnh 1 m. Nhãn qua xe về phía +y và xa dần, không sát gap, yaw nhảy tối đa 2.9 độ. Vẫn có thể là nhãn kéo dài sau khi vật thể không còn quan sát được. Cần nguồn đầy đủ để phân biệt, chưa đề xuất sửa nhãn."
+  },
+  {
+    "ep": "01-miss-L1369-42",
+    "root_cause": "MDL",
+    "evidence": "P5, #38: Chọn MDL: v2 miss 13/13 frame 42–54, v1 chỉ miss 2/13. Ở 11 frame v1 khớp, IoU từ 0.597 đến 0.916; IoU lớn nhất của mọi hộp v2 trong cả episode chỉ 0.077, dưới ngưỡng 0.3. BEV 42,43,44,50 cho thấy frame 42,44,50 có cụm hỗ trợ nhãn và hộp v1 khớp. Trung vị 37 điểm, xa 13.68 m; frame 43 chỉ 3 điểm nên có thể kèm SNS, frame 53 cả hai bản miss. Nhãn nhảy diện tích 0.31 m², yaw 9.0 độ, không có gap và timestamp CSV khớp ego. Đây là bằng chứng cho ca này, chưa thể suy rộng ra toàn dữ liệu."
+  },
+  {
+    "ep": "04-miss-L1370-42",
+    "root_cause": "SNS",
+    "evidence": "P5, #39: Nghiêng SNS vì vật thể xa 68.41 m và điểm thưa. Cả hai bản miss ở 4 frame 42,45,47,49; số điểm tương ứng 17,18,24,31. Trung vị trên cả khoảng 42–49 là 24 điểm. Đã xem BEV 41,42,45,49: ngay frame 41 cũng không thấy điểm trên ảnh, dù support có 25 điểm và cả hai bản khớp IoU 0.609. Vì vậy không dùng ảnh trống để khẳng định mất LiDAR. Không sát gap, yaw nhảy 6.8 độ. Cần LiDAR đầy đủ và so các track cùng class/độ xa để phân biệt SNS với MDL."
+  },
+  {
+    "ep": "04-miss-L1209-12",
+    "root_cause": "SNS",
+    "evidence": "P5, #40: Chọn SNS: cả hai bản miss 3/3 frame 12–14, điểm trong hộp đều 0, khoảng cách 14.81,32.58,50.80 m. BEV 11–14 cho thấy frame 11 còn cụm rõ, có 988 điểm và cả hai bản khớp IoU 0.922; từ 12–14 không thấy cụm trong hộp hoặc vùng mở rộng mỗi cạnh 1 m khi nhãn qua xe về phía +y. Không sát gap, yaw nhảy tối đa 5.7 độ. Cần LiDAR đầy đủ để kiểm vùng nhìn và che khuất, đồng thời loại khả năng nhãn kéo dài quá đoạn quan sát được; chưa đề xuất sửa nhãn."
+  }
+]
