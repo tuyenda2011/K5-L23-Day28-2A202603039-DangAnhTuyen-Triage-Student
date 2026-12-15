@@ -2,21 +2,29 @@
 
 MSSV **2A202603083** · Nhóm **44 - Đặng Anh Tuyền** · **P1 - Trưởng đánh giá** · 15/12/2026 (GMT+7).
 
-**P1 COMPLETED_AUTO_REVIEWED trong phạm vi phân tích, kiểm chứng và chuẩn bị hồ sơ được ủy quyền.** Đã hoàn tất 8/8 episode và 5/5 phản biện bằng phương pháp tự động được người dùng xác nhận coach cho phép; triage FINAL đã nhập/xuất lại thành công qua giao diện chính thức. T4 **READY_TO_SEND**, chưa gửi P2; Exit ticket đã soạn đủ ba câu, chưa nộp chính thức. Không xác nhận cả nhóm đã nộp bài hoặc điểm coach.
+**P1 TECHNICAL WORK COMPLETED.** T2–T3, Weighted Recall, 8/8 episode và 5/5 phản biện AUTO_REVIEWED đã hoàn tất; Validator và UI PASS. Bài học cá nhân và nội dung ba câu Exit ticket đều **CONFIRMED_BY_STUDENT** theo xác nhận trực tiếp của Nguyễn Thanh Quang trong phiên ngày 15/12/2026 (GMT+7).
+
+| Phạm vi kết thúc | Trạng thái thực tế |
+| --- | --- |
+| P1 TECHNICAL WORK | COMPLETED |
+| P1 ADMINISTRATIVE TASKS | PENDING: Exit ticket READY_TO_SUBMIT, bàn giao P2 READY_TO_SEND; chưa thực sự nộp/gửi |
+| GROUP SUBMISSION | NOT READY: chưa có bản hợp nhất `ket-qua/triage.json` và `ket-qua/fixes.csv`; P4/lead cần hoàn tất hồ sơ nhóm |
+
+Sinh viên xác nhận đã đọc và đồng ý bài học, đã đọc và xác nhận cả ba câu Exit ticket, chấp nhận 8/8 episode và 5/5 phản biện AUTO_REVIEWED, đồng thời xác nhận coach đã cho phép ghi nhận phương pháp tự động hóa trong hồ sơ hiện tại. Đây là xác nhận nội dung thực tế trong phiên này; không đồng nghĩa đã quan sát thủ công từng ca, đã nộp Exit ticket hoặc đã bàn giao P2. Không còn chờ xác nhận lại các nội dung trên.
 
 ## Việc đã thực hiện
 
 | Phần việc | Kết quả và bằng chứng | Trạng thái |
 | --- | --- | --- |
-| T2 tái lập | [metrics_repro.md](../../ket-qua/metrics_repro.md): v1/v2, tử/mẫu, 60 số đếm và 24 tỷ lệ khớp số công bố ở độ làm tròn 0,01 đpt | Giữ nguyên kết quả/bàn giao theo checkpoint |
-| T3 cắt lát/thời gian | [slices.md](../../ket-qua/slices.md): 6 phân hoạch, paired lost/gained, gap, vị trí và lỗi đồng thời | Giữ nguyên kết quả |
+| T2 tái lập | [metrics_repro.md](../../ket-qua/metrics_repro.md): v1/v2, tử/mẫu, 60 số đếm và 24 tỷ lệ khớp số công bố ở độ làm tròn 0,01 đpt | Hoàn thành; giữ nguyên kết quả/bàn giao theo checkpoint |
+| T3 cắt lát/thời gian | [slices.md](../../ket-qua/slices.md): 6 phân hoạch, paired lost/gained, gap, vị trí và lỗi đồng thời | Hoàn thành; giữ nguyên kết quả |
 | Weighted Recall | Cùng trọng số 1,1,1,2,2, lý do và đối chứng mọi trọng số bằng 1 đã kiểm | Hoàn thành; lý do đã được sinh viên xác nhận theo checkpoint |
 | T4 tám ca #1–8 | Có mã hợp lệ, evidence định lượng, giả thuyết cạnh tranh, phép đo phân biệt, giới hạn và nguồn | FINAL; AUTO_REVIEWED 8/8; HUMAN_REVIEWED 0/8 |
 | Phản biện P5 | Năm ca khác nhau ngoài phần P1, nguồn thật ghim commit/hash; có kiểm số và đề nghị xem lại | AUTO_REVIEWED 5/5; HUMAN_REVIEWED 0/5 |
 | Validator/UI | Schema/mẫu/ID/evidence và đối chiếu nguồn PASS; nhập/xuất, tải lại, nhập lặp PASS | Hoàn thành kỹ thuật; không chấm nguyên nhân đúng |
 | Bàn giao P2 | Gói P1_P2_HANDOFF_FINAL.zip, manifest, tin nhắn và hướng dẫn nhập/xử lý xung đột | READY_TO_SEND; chưa gửi/chưa xác nhận nhận |
-| Bài học cá nhân | Nội dung đề xuất từ việc đã kiểm chứng, có ghi hỗ trợ AI | Đã biên tập; chưa xác nhận trải nghiệm cá nhân độc lập |
-| Exit ticket | Đủ ba câu theo mẫu, có lập luận và ví dụ tổng hợp đã kiểm, giữ cục bộ | AI_ASSISTED_ANSWER_COMPLETE; NOT_SUBMITTED |
+| Bài học cá nhân | Sinh viên đã đọc và đồng ý nội dung, giữ giải thích hỗ trợ AI và kiểm chứng | CONFIRMED_BY_STUDENT |
+| Exit ticket | Đủ ba câu theo mẫu, đúng Nguyễn Thanh Quang, MSSV 2A202603083, nhóm 44; nội dung đã được sinh viên xác nhận | Nội dung CONFIRMED_BY_STUDENT; nộp bài READY_TO_SUBMIT, chưa nộp |
 | Hỗ trợ T6 | [Báo cáo nhóm](group_report.md), [quyết định](../../ket-qua/decision.md), [5 slide](../../ket-qua/present.pdf) từ số tổng hợp | Giữ nguyên; chờ P4/lead nghiệm thu phần của họ |
 
 ## Kết quả đã kiểm chứng
@@ -57,11 +65,13 @@ Kết quả: **4 phát biểu khớp summary chính thức; 4 IoU có ứng viê
 
 ## Kiểm chứng và bảo toàn
 
-Giữ checkpoint **62 passed, 0 failed, 0 skipped**; không chạy lại bộ test hoặc T2–T3 đã PASS. Các phép kiểm mới dành cho bản FINAL. Metrics v1/v2, sáu phân hoạch, Weighted Recall/lý do, mẫu 40 và toàn bộ đầu vào không đổi; không sửa evalkit, HTML chính thức hoặc dữ liệu đồng đội.
+Giữ checkpoint **62 passed, 0 failed, 0 skipped**; không chạy lại bộ test hoặc T2–T3 đã PASS, không thêm công cụ hoặc test. Lượt chốt này chỉ đối chiếu hồ sơ hiện có, đủ ba câu Exit ticket, manifest/hash gói bàn giao và phạm vi Git. Metrics v1/v2, sáu phân hoạch, Weighted Recall/lý do, mẫu 40 và toàn bộ đầu vào không đổi; không sửa evalkit, HTML chính thức hoặc dữ liệu đồng đội.
 
 Chi tiết chỉ ở `local/p1/completion-20261215/final/`: triage FINAL, năm phản biện, ledger, validator, kiểm UI, đối chiếu nguồn, authorization, bài học, Exit ticket, manifest và gói bàn giao. Nguồn đo ở thư mục cha được sao vào gói nội bộ để truy vết. Trạng thái hiện hành: `final/execution-summary.json`, `final/validator.json`, `final/browser-final-validation.json`, `final/final-status.json`; các draft/status ở thư mục chuẩn bị là checkpoint lịch sử. Phiên 8844 vẫn giữ ledger xác nhận thủ công riêng, không được dùng số 0 của ledger đó để suy ra chưa có AUTO_REVIEWED.
 
-## Bài học cá nhân — nội dung đề xuất có hỗ trợ AI
+## Bài học cá nhân — CONFIRMED_BY_STUDENT
+
+Nguyễn Thanh Quang, MSSV 2A202603083, P1 nhóm 44, đã xác nhận trực tiếp trong phiên ngày 15/12/2026: đã đọc và đồng ý nội dung bài học cá nhân. Giữ nguyên nội dung đã xác nhận dưới đây và nguồn gốc hỗ trợ AI; xác nhận nội dung không đổi ledger quan sát thủ công.
 
 Tái lập Recall và Precision cần giữ cùng giao thức matching và cộng TP, GT, Pred trước khi chia. Phân tích slices cần đọc cả tử số và mẫu số, tránh cộng các lát chồng nhau. Recall thường giảm từ 83,3773% xuống 79,7829%; Weighted Recall với cùng trọng số 1,1,1,2,2 giảm từ 83,5181% xuống 78,1012%. Bộ trọng số này dùng để kiểm độ nhạy khi tăng tầm quan trọng class 4–5, chưa phải trọng số rủi ro được coach phê duyệt.
 
@@ -73,14 +83,16 @@ Tự động hóa giúp truy vết số đo, phát hiện khác biệt phạm vi
 
 Exit ticket có bản trả lời hoàn chỉnh theo templates/exit_ticket.md, biên tập từ EXIT_TICKET_STUDY.md: phân biệt LBL/MDL; episode thay frame; kết luận bất định/phép đo bổ sung. Ví dụ được kiểm trực tiếp: **40 episode = 148 lượt frame-sự-kiện; 8 ca P1 = 13 lượt**, nên phần P1 là **20%** theo ca nhưng **8,7838%** theo lượt frame-sự-kiện. Đây là tổng n_frames của episode, khác frame vật lý phân biệt; ví dụ cho thấy trọng số theo thời lượng, không suy tỷ lệ nguyên nhân/rủi ro toàn bộ dữ liệu.
 
-Bản trả lời ghi hỗ trợ AI được phép; chưa có bằng chứng nộp đúng kênh coach, không khai sinh viên tự làm độc lập hoặc đã nộp. Bài học là đề xuất từ hồ sơ thực tế, chưa ghi thành xác nhận trải nghiệm cá nhân của sinh viên.
+Bản cuối: `local/p1/completion-20261215/final/EXIT_TICKET_FINAL.md`. Nội dung **CONFIRMED_BY_STUDENT**: sinh viên đã đọc và xác nhận cả ba câu trong phiên ngày 15/12/2026. Trạng thái nộp **READY_TO_SUBMIT**, chưa nộp chính thức. Người dùng cho phép nộp khi coach cho phép nộp tự động, có đúng kênh chính thức và quyền truy cập; hiện chưa tìm thấy thông báo kênh/quyền truy cập hoặc bằng chứng coach cho phép tự động nộp. Quyền dùng AI soạn nội dung được ghi riêng với quyền tự động nộp. Xác nhận nội dung không phải bằng chứng SUBMITTED.
 
 Người nhận T4: **Nguyễn Cao Ngọc Đức – P2**. Đã chuẩn bị đủ gói FINAL, phản biện, validator, nguồn đo/manifest và P2_MESSAGE_READY.txt. **READY_TO_SEND**, chưa gửi/chưa có phản hồi nhận vì chưa xác định được kênh nội bộ được coach duyệt. Đây là phương án chuẩn bị bàn giao được chỉ thị cho phép khi chưa gửi trực tiếp được. Không chọn email/kênh thay lớp hoặc ghi đè triage.json chung. T2–T3 đã bàn giao theo checkpoint; T4 chưa được ghi SENT/RECEIVED.
 
-## Sử dụng AI, quyền công khai và phần còn chờ
+Tệp cần gửi: `local/p1/completion-20261215/final/P1_P2_HANDOFF_FINAL.zip`; dùng nguyên tin nhắn `local/p1/completion-20261215/final/P2_MESSAGE_READY.txt`. Đã đối chiếu gói có đủ 8 episode, 5 phản biện, Validator/UI PASS, nhóm 44, đúng người nhận; 15 tệp trong manifest khớp SHA-256/kích thước trong manifest, tổng 16 mục gồm manifest. Gói chỉ chứa hồ sơ và số đo dẫn xuất nội bộ phục vụ truy vết, không có ảnh, nhãn đầu vào, point cloud, `.env` hoặc student_pack; chỉ được gửi qua kênh nội bộ được duyệt. Gói hiện có được giữ nguyên.
 
-AI hỗ trợ mã đo/kiểm, tự động hóa và soạn hồ sơ theo quyền người dùng xác nhận coach cho phép. Dữ liệu từng ca được xử lý xác định trên máy; không đưa ảnh, nhãn, point cloud, tọa độ, số từng hộp hoặc evidence episode vào ngữ cảnh AI bên ngoài. Chỉ số tổng hợp/trạng thái dùng để biên tập báo cáo. Gợi ý AI được kiểm bằng nguồn số, giao thức chính thức, thống kê phạm vi, hash bảo toàn và UI roundtrip. AUTO_REVIEWED phân biệt rõ với HUMAN_REVIEWED; không có xác nhận thủ công mới.
+## Sử dụng AI, bảo mật và phần còn chờ
 
-Repo hiện Public. Commit/push lượt này chỉ gồm báo cáo cá nhân tổng hợp theo ủy quyền người dùng; không công khai evidence episode/track. Không đưa .env, local/, student_pack, ảnh, nhãn, point cloud, ZIP hoặc checkpoint vào commit; không force push/thay công việc đồng đội/tạo tag nộp thay lead. Metrics, slices và báo cáo nhóm giữ nguyên. Quyền công khai chi tiết chưa xác nhận nên chi tiết chỉ chuyển qua kênh nội bộ được coach duyệt.
+AI hỗ trợ mã đo/kiểm, tự động hóa và soạn hồ sơ theo quyền người dùng xác nhận coach cho phép. Số đo từng ca được kiểm cục bộ với dữ liệu được giao; lượt chốt này chỉ dùng số tổng hợp và trạng thái để biên tập. Gợi ý AI được đối chiếu nguồn số, giao thức matching chính thức, phạm vi thống kê, hash bảo toàn và UI roundtrip đã PASS. Bài học và Exit ticket có hỗ trợ AI đã được sinh viên đọc và xác nhận; AUTO_REVIEWED vẫn phân biệt với HUMAN_REVIEWED, không phát sinh xác nhận quan sát thủ công.
 
-Còn chờ ngoài hồ sơ tự động: gửi gói P2 qua kênh được lớp duyệt và xác nhận nhận; nộp Exit ticket khi có kênh/quyền truy cập/ủy quyền nộp; sinh viên đọc/sửa/xác nhận nếu dùng bài học như trải nghiệm của mình; P5 làm rõ phạm vi số nguồn; P4/lead nghiệm thu hồ sơ nhóm; coach chấm điểm. SUBMISSION.md quy định kênh nội bộ, kênh Exit ticket và tài khoản LMS cá nhân; chưa có thông tin kênh/tài khoản để tự thực hiện các bước đó. Thao tác tối thiểu còn thiếu là chuyển đúng gói đã chuẩn bị và nộp đúng bản Exit ticket đã soạn qua kênh được xác nhận. Không tự chấm 100/100 hoặc coi FINAL P1 là bằng chứng nhóm đã nộp bài.
+Repository Public: lượt chốt chỉ commit/push `report/team/2A202603083_NguyenThanhQuang.md` theo ủy quyền. `.env`, `local/`, student_pack, dữ liệu VinFast, ảnh, nhãn, point cloud, ZIP và bằng chứng chi tiết không được stage/push. Không ghi đè công việc đồng đội, không force push hoặc tạo tag nộp thay lead. Metrics, slices và báo cáo nhóm giữ nguyên.
+
+Hai việc hành chính P1 còn thiếu là nộp đúng Exit ticket khi đủ điều kiện và gửi gói P2 qua kênh nội bộ được coach duyệt, lưu bằng chứng thực tế tương ứng. SUBMISSION.md chỉ quy định loại kênh và tài khoản LMS cá nhân; kiểm tra hồ sơ, Gmail và tìm kiếm Drive chưa xác định được kênh phù hợp. Việc P5 làm rõ phạm vi số liệu vẫn là giới hạn của phản biện đã hoàn tất, không phải yêu cầu xác nhận lại sinh viên. GROUP SUBMISSION NOT READY độc lập với việc kỹ thuật P1 đã hoàn tất; không suy từ báo cáo P1 rằng cả nhóm đã nộp bài. Coach quyết định điểm, không tự chấm 100/100.
